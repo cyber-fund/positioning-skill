@@ -19,5 +19,5 @@ To work on the skill:
 - Do not hard-depend on any harness-specific tool. Interactive question tools,
   subagents, and web search are all optional with plain-text fallbacks spelled
   out in SKILL.md.
-- The single source of truth for the version is the SKILL.md `metadata.version`
-  field — bump it there when you change the skill.
+- Bump `version` in `.claude-plugin/plugin.json`, `.claude-plugin/marketplace.json`,
+  and the SKILL.md `metadata` together when you change the skill.

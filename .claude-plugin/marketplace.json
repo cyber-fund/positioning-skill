@@ -1,0 +1,19 @@
+{
+  "name": "positioning-plugins",
+  "description": "Positioning and strategy skills for startups: a 15-minute forced-choice positioning session with co-founder compile and a 90-day proof plan.",
+  "owner": {
+    "name": "cyber.fund",
+    "url": "https://github.com/cyber-fund"
+  },
+  "plugins": [
+    {
+      "name": "positioning",
+      "source": "./",
+      "description": "A 15-minute forced-choice positioning session for startups. Pick a category path, define who you ignore, write a sub-30-word positioning statement, find your mind-virus phrase, and plan a 90-day window of proof. Co-founders run it solo; the skill compiles their answers and forces the tiebreaks.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Stepan Gershuni"
+      }
+    }
+  ]
+}

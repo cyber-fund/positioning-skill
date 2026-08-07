@@ -76,35 +76,32 @@ A `positioning/` folder in your project with one main document:
 
 ## Install
 
-This is a portable [Agent Skill](https://agentskills.io) — a folder, not a
-plugin. Point your agent at this repo and drop the skill into place.
+Ships as a one-command plugin for Claude Code / Cowork / Codex, and as a
+portable [Agent Skill](https://agentskills.io) folder for everything else.
 
 **Claude Code / Claude Cowork**
 
 ```
-git clone git@github.com:cyber-fund/positioning-skill.git
-# personal (all projects):
-cp -R positioning-skill/skills/positioning ~/.claude/skills/positioning
-# or project-scoped:
-cp -R positioning-skill/skills/positioning <your-project>/.claude/skills/positioning
+/plugin marketplace add cyber-fund/positioning-skill
+/plugin install positioning@positioning-plugins
 ```
 
 Then run `/positioning`.
 
 **Codex**
 
-```
-git clone git@github.com:cyber-fund/positioning-skill.git
-```
+Settings → Plugins → **Add plugin marketplace** → paste
+`cyber-fund/positioning-skill` as the source (leave Git ref on `main`) → **Add
+marketplace** → install **positioning**.
 
-Codex discovers the skill via `.agents/skills/` when you work inside the repo,
-or copy `skills/positioning` into your own project the same way. Then invoke
-`$positioning` (or browse `/skills`).
+Then invoke `$positioning` (or browse `/skills`).
 
 **claude.ai** — upload the `skills/positioning/` folder as a Skill.
 
-**Anything else that speaks Agent Skills** — the skill is spec-compliant;
-point your agent at `skills/positioning/`.
+**Manual / any Agent Skills runtime** — the skill is spec-compliant. Clone the
+repo and copy `skills/positioning` into your `~/.claude/skills/` (or a
+project's `.claude/skills/`), or point your agent at `skills/positioning/`
+directly.
 
 ## Example output
 

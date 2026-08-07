@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "positioning",
+  "displayName": "Positioning",
+  "description": "A 15-minute forced-choice positioning session for startups. Pick a category path (compete, reframe, or create), define who you ignore, write a sub-30-word positioning statement, find your mind-virus phrase, and plan a 90-day window of proof. Co-founders run it solo; the skill compiles their answers and forces the tiebreaks.",
+  "version": "2.0.0",
+  "author": {
+    "name": "Stepan Gershuni",
+    "url": "https://cyber.fund"
+  },
+  "homepage": "https://github.com/cyber-fund/positioning-skill",
+  "repository": "https://github.com/cyber-fund/positioning-skill",
+  "license": "MIT",
+  "keywords": [
+    "positioning",
+    "strategy",
+    "startups",
+    "branding",
+    "category-design",
+    "messaging",
+    "competitive-analysis",
+    "founder-alignment"
+  ],
+  "metadata": {
+    "category": "strategy"
+  }
+}
