@@ -121,8 +121,17 @@ introduces. Then place the named players and this company on both. Two axes,
 real competitors, plotted - not adjectives. The useful output is the empty
 quadrant.
 
-If the company's own axis is the same as the leader's, the category answer is
-wrong. Go back to Q5.
+Two consistency checks, both cheap and both commonly needed:
+
+- **Same axis as the leader?** Then the category answer is wrong. Go back to Q5.
+- **Compete, but a new axis?** Introducing a new axis of competition *is* the
+  framework's definition of reframing. A founder who picks compete and then
+  describes a new standard has answered reframe without noticing. Say so
+  plainly and make them resolve it: either the new axis is a feature inside the
+  existing category and the old scoreboard still applies, or it is the new
+  standard and the path is reframe. Do not leave it unresolved - it decides
+  whether naming a smaller competitor helps or hurts, and it will resurface
+  every time someone writes copy.
 
 ## Phase 3 - USP (minutes 7-10)
 
