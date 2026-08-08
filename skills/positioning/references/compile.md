@@ -34,15 +34,15 @@ compile is the tiebreaker of record - say so up front.
    2. **Category path.** Compete, reframe or create.
    3. **USP.** The value proposition and the differentiator.
    4. **Position.** It derives from 3, so it usually resolves itself once 3 is
-      settled. If it doesn't, the statement was decoration.
+      settled. If it doesn't, the positioning statement was decoration.
    5. **Brand.** Archetype and zinger.
 
 4. Generate `positioning/positioning.md` from `assets/pack-template.md`,
    including both halves of the message architecture. Run the skeptic pass from
-   the session script on the final statement, the key messages and the elevator
+   the session script on the final positioning statement, the key messages and the elevator
    story - claims survive or become dated bets in the 90-day plan.
 
-5. **Draft vs final.** Show every founder's verbatim statement side by side
+5. **Draft vs final.** Show every founder's verbatim positioning statement side by side
    with the final, plus 1-2 sentences on what changed and why. Do not soften
    whose framing lost. If a session was relayed by an advisor rather than
    answered by a founder, label it and weight it accordingly.

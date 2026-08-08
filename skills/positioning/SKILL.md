@@ -1,6 +1,6 @@
 ---
 name: positioning
-description: Run a 15-minute forced-choice positioning session for a startup. Work in order - target market, then category, then USP, then the position that derives from it. Produces the full message architecture (target market, category, position, value proposition, key messages, elevator story, mission, archetype, personality, voice, triggers, zingers, narrative), a brand archetype off the twelve-archetype wheel, and a 90-day window of proof. Each co-founder runs it solo; the skill then compiles all answers, surfaces contradictions, and forces decisions. Use when a company needs positioning, messaging, category strategy, a value proposition, brand voice, or founder alignment on "why us".
+description: Run a 15-minute forced-choice positioning session for a startup. Work in order - target market, then category, then USP, then the position that derives from it. Produces the full message architecture (target market, category, position, positioning one-liner, value proposition, key messages, elevator story, mission, archetype, personality, voice, triggers, zingers, narrative), three distinct lines (internal positioning statement, external one-liner, tagline), a brand archetype off the twelve-archetype wheel, and a 90-day window of proof. Each co-founder runs it solo; the skill then compiles all answers, surfaces contradictions, and forces decisions. Use when a company needs positioning, messaging, category strategy, a value proposition, brand voice, or founder alignment on "why us".
 license: MIT
 metadata:
   author: "Stepan Gershuni, cyber.fund"
@@ -48,7 +48,7 @@ confirmed in one pass, not asked one at a time.
 background during setup. If only web search is available, run a few quick
 searches inline. If there is no web access, skip research and say so in the
 output. Never invent competitors. Research is consumed at the **category**
-phase, not at the statement - it changes which path is honest, so it has to
+phase, not at the positioning statement - it changes which path is honest, so it has to
 land before the path is chosen.
 
 **Audit what already exists.** If the company has live copy, quote its
@@ -84,15 +84,23 @@ the leader owns and which one you introduce. Then **USP**: the So-what drill
 down to the value proposition, the differentiator that is relevant and
 structural, and the irreversible moment behind "why now". Only then the
 **position**, compressed into an ONLYness or FIRSTness statement under 30
-words - derived from the USP, never invented ahead of it. Then the zinger the
-market can repeat without you in the room, the archetype that gives the
-position a feel and fills four more rows, and a minimum viable proof plus three
-dated proofs for the next 90 days. Detail lives in the reference scripts - load
-only the one you need.
+words - derived from the USP, never invented ahead of it. That phase produces
+**three separate lines and they are not interchangeable**: the positioning
+statement (internal, all four ONLYness slots filled, never published), the
+positioning one-liner (external, the website headline, the statement
+distilled), and the zinger (the tagline - "Think Different", "Keep Thinking",
+"Do the Impossible"). Then the archetype that gives the position a feel and
+fills four more rows, and a minimum viable proof plus three dated proofs for
+the next 90 days. Detail lives in the reference scripts - load only the one you
+need.
 
 ## Quality rules (apply to every artifact)
 
-- No sentence over 20 words. Statement under 30 words.
+- No sentence over 20 words, except the positioning statement, which is long
+  on purpose and keeps all four of its slots. Brevity belongs in the one-liner
+  and the zinger.
+- Never call the positioning statement just "the statement". Say which of the
+  three lines you mean and who reads it.
 - No unverifiable adjectives: innovative, cutting-edge, world-class, unique,
   seamless, revolutionary. Plus whatever the research returns as table stakes.
 - Every claim is either true today or explicitly a bet with a proof date.

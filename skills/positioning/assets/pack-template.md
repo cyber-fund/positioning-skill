@@ -4,17 +4,42 @@
 record of the worldview and the claims. Corrections append; they do not
 erase.*
 
-## Positioning statement
+## The three lines
+
+Three sentences, three different jobs, three different audiences. Do not
+collapse them into one, and do not use one where another belongs.
+
+**Positioning statement** - internal. Never published. Every slot filled.
 
 > {We are the ONLY/FIRST {category} that {delivers X}, unlike {competitor},
 > which only {delivers Y}.}
 
-*Under 30 words. {If FIRST: "First" has a shelf life - when others join the
-category and someone starts redefining "best", drop it.}*
+*The four slots are the mechanism: category, delivered benefit, named
+competitor, and the constriction. A differentiated role only means something
+against something, so none of the slots is optional. This sentence exists so
+that everyone writing anything works from one definition of the role you play
+and who you beat. It is long on purpose. {If FIRST: "First" has a shelf life -
+when others join the category and someone starts redefining "best", drop it.}*
 
-{If any part of the statement did not survive the skeptic pass, add the
-pre-proof variant here, written as "By {date} ...", and point at the
-verification log.}
+{If any part of it did not survive the skeptic pass, add the pre-proof variant
+here, written as "By {date} ...", and point at the verification log.}
+
+**Positioning one-liner** - external. The website headline.
+
+> {}
+
+*The positioning statement distilled to something a stranger understands in
+one read. It keeps the category and the benefit; it drops the competitor and
+the constriction, because you do not name enemies on your own homepage. Short.
+If it needs a second clause, it is not distilled yet.*
+
+**Zinger** - the tagline.
+
+> {}
+
+*Not a description of the product. The line that carries the feeling: "Think
+Different", "Keep Thinking", "Do the Impossible". It should rhyme with the
+archetype, survive being said out loud, and still make sense in five years.*
 
 ## Message architecture
 
@@ -28,7 +53,8 @@ another.
 |---|---|
 | **Target market** | {The market you serve. A buyer and a segment - a role plus a qualifier, not an industry.} |
 | **Category** | {The group of peers you belong to} - path: {compete / reframe / create} |
-| **Position** | {Your differentiated role in the industry and your ultimate customer relevance, in one sentence. Rooted in the competitive advantage below.} |
+| **Position** | {Your differentiated role in the industry and your ultimate customer relevance, in one sentence. Rooted in the competitive advantage below. This is the positioning statement.} |
+| **Positioning one-liner** | {The distilled, external version. Website headline. Category plus benefit, no competitor.} |
 | **Value proposition** | {The key benefit you promise your most important customers - the wall the So-what drill hit} |
 | **Key messages** | 1. {} <br> 2. {} <br> 3. {} <br> *(Three to five. No more. Each must be understood within a stated timeframe.)* |
 | **Elevator story** | {The corporate story in brief - just the facts. Dry, matter-of-fact, 60 words max. No adjectives you cannot verify.} |
@@ -42,7 +68,7 @@ another.
 | **Personality** | {Three adjectives. Traits, not aspirations.} |
 | **Voice** | {Launch copy should sound {traits}, never {shadow}.} |
 | **Triggers** | {The archetype's driver from the wheel, plus the one or two secondary emotional levers this buyer actually responds to} |
-| **Zingers** | {Repeatable, memorable sound bites that ignite the narrative in people's minds. The phrase the market repeats without you in the room.} |
+| **Zingers** | {The tagline. A repeatable, memorable sound bite that ignites the narrative in people's minds - "Think Different", "Keep Thinking", "Do the Impossible". Carries the feeling, not the feature set.} |
 | **Narrative** | {The emotionally charged story that convinces and converts prospects. The counterpart to the elevator story: same facts, told to move someone.} |
 
 This table is the script. Announcements, first tweets, partner co-marketing,
@@ -125,7 +151,7 @@ evidentiary weight, and a buyer will see that.}
 plus 1-2 sentences on what changed and why. Do not soften whose framing lost.}
 
 > **{Founder}:** "{verbatim draft}"
-> **Final:** "{final statement}"
+> **Final:** "{final positioning statement}"
 > **What changed:** {one or two sentences}
 
 {If no founder wrote a draft - a relayed or advisor-run session - say so

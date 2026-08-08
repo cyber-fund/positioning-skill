@@ -2,7 +2,7 @@
 
 Launched in the background during session setup. Hard timebox: about 4
 minutes, best-effort. It is consumed at the **category** phase (minute 4), not
-at the statement - the path choice depends on it. A late result is folded in at
+at the positioning statement - the path choice depends on it. A late result is folded in at
 compile; never make the founder wait for it.
 
 ## How to run it

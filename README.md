@@ -36,9 +36,13 @@ category.
 wall), why you and not the alternative, and what changed in the world that
 makes this urgent now.
 
-**Position.** *Now* you write the statement, under 30 words, derived from the
-USP rather than invented ahead of it. Then the phrase you want the market to
-repeat about you.
+**Position.** *Now* you write it, derived from the USP rather than invented
+ahead of it. This produces three separate lines and the skill will not let you
+confuse them: the **positioning statement** (internal, never published, all
+four ONLYness slots filled - it's long on purpose), the **positioning
+one-liner** (the distilled version that goes on your website), and the
+**zinger** (the tagline: "Think Different", "Keep Thinking", "Do the
+Impossible").
 
 **Brand.** You pick how the brand should feel from a twelve-archetype wheel -
 the skill proposes one with its reasoning, you overrule it if it's wrong. That
@@ -69,7 +73,7 @@ For each disagreement it makes you pick a side - or explicitly write "we'll
 decide together by [date]". No blending two answers into mush. It works
 through the conflicts in dependency order, starting with who you're selling
 to, because nothing downstream is comparable until that's settled. Every
-founder's original draft is shown next to the final statement.
+founder's original draft is shown next to the final positioning statement.
 
 Solo founder? You get the final pack right after Step 1 - no Step 2 needed.
 
@@ -77,10 +81,11 @@ Solo founder? You get the final pack right after Step 1 - no Step 2 needed.
 
 A `positioning/` folder in your project with one main document:
 
-- **Positioning statement** under 30 words
+- **Three lines, labelled** - the internal positioning statement, the external
+  one-liner for your website, and the tagline
 - **Message architecture**, both halves:
-  - *Positioning* - target market, category, position, value proposition, key
-    messages, elevator story
+  - *Positioning* - target market, category, position, positioning one-liner,
+    value proposition, key messages, elevator story
   - *Brand* - mission, archetype, personality, voice, triggers, zingers,
     narrative
 - **Current copy audit** - your live headlines, marked table stakes, borrowed,
@@ -127,13 +132,16 @@ directly.
 
 ## Example output
 
+The positioning statement (internal, all four slots filled):
+
 > We are the only incident-response platform that finds root cause before
 > customers notice, unlike dashboard-first monitoring tools, which only show
 > symptoms.
 
 ## Quality rules
 
-- No sentence over 20 words; statement under 30
+- No sentence over 20 words, except the positioning statement, which keeps all
+  four of its slots. Brevity belongs in the one-liner and the tagline
 - No unverifiable adjectives - "innovative", "cutting-edge", "world-class"
   don't survive
 - Every claim is true today or explicitly a bet with a proof date

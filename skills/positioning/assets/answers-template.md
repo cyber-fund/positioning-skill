@@ -30,22 +30,24 @@ their session.*
 
 **Position**
 
-- **Q10 statement (verbatim):** "{}"
+- **Q10 positioning statement (verbatim, internal):** "{}"
   - Status arbitrage check: {}
   - Constriction check: {}
-- **Q11 zingers:** "{}" - {coined / first-in-line to an existing term}
+- **Q11 positioning one-liner (external, website):** "{}"
+- **Q12 zinger / tagline:** "{}" - {coined / first-in-line to an existing term}
+  - Rhymes with the archetype? {}
 
 **Brand**
 
-- **Q12 archetype:** {archetype} ({core motivation}) - driver: {}
+- **Q13 archetype:** {archetype} ({core motivation}) - driver: {}
   - Proposed by the skill: {} - overridden? {}
   - Personality: {} / Voice: {} / Triggers: {}
   - Mission: {} / Narrative: {}
 
 **Proof**
 
-- **Q13 minimum viable proof:** {} ({date})
-- **Q14 proofs:**
+- **Q14 minimum viable proof:** {} ({date})
+- **Q15 proofs:**
   1. {} ({type}, {date}, {public / private})
   2. {} ({type}, {date}, {public / private})
   3. {} ({type}, {date}, {public / private})

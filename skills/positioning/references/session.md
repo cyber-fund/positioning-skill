@@ -100,7 +100,7 @@ how many people have heard of the space.
 Then one path-specific follow-up:
 
 - Compete → **Who is the leader, and why are they unfit to lead?** Specific -
-  not "we have better tech". Apply status arbitrage now, not at the statement:
+  not "we have better tech". Apply status arbitrage now, not at the positioning statement:
   if the honest answer is a player whose owned axis this company cannot win,
   say so and offer a bigger enemy or the old way of doing things instead.
 - Reframe → **What is the new axis?** What does "good" actually mean that the
@@ -152,11 +152,24 @@ true three years ago, it is not an irreversible moment.
 
 ## Phase 4 - Position (minutes 10-12)
 
-Now, and only now, the statement. It articulates the differentiated role in
-the industry and the ultimate customer relevance, and it is derived from
-Phase 3 - not invented here.
+This phase produces **three separate lines**, and conflating them is the most
+common failure in the whole exercise. Name them explicitly to the founder:
 
-**Q10. The statement.** Template depends on path:
+1. **The positioning statement** - internal, never published, all four slots
+   filled. It articulates the differentiated role in the industry and the
+   ultimate customer relevance. Long on purpose.
+2. **The positioning one-liner** - external, the website headline. The
+   statement distilled.
+3. **The zinger** - the tagline. Not a description at all.
+
+Never call the first one just "the statement". A founder handed a 28-word
+internal sentence as "your statement" will reasonably think it is too long,
+because they are picturing a headline. Say which line is which and who reads
+it.
+
+All three derive from Phase 3. None is invented here.
+
+**Q10. The positioning statement.** Template depends on path:
 
 - Compete / Reframe: **"We are the ONLY [category] that [delivers X], unlike
   [competitor], which only [delivers Y]."**
@@ -165,9 +178,15 @@ Phase 3 - not invented here.
   it. Note this in the pack.
 
 X comes from Q7 and Q8. If X is not traceable to the value proposition or the
-USP, the statement is decoration - reject it and go back.
+USP, the positioning statement is decoration - reject it and go back.
 
-The founder writes it - gut, under 30 words. Then two checks:
+The four slots are the mechanism. Do not let the founder shorten this one by
+dropping the competitor or the constriction: a differentiated role only means
+something against something. Brevity belongs in Q11, not here. There is no
+hard word limit, but if it runs past about 30 words the category slot is
+usually doing too much work.
+
+The founder writes it - gut. Then two checks:
 
 - **Status arbitrage.** The competitor you name is on stage with you. On the
   **compete** path, never elevate a low-status brand by naming it: if the named
@@ -184,23 +203,40 @@ The founder writes it - gut, under 30 words. Then two checks:
   value proposition to the one thing they are limited to. Fair, specific,
   reductive.
 
-**Q11. Zingers - the mind virus.** "What is the single word or phrase your
-brand should own - sticky enough that the market repeats it without you in the
-room?" Stickiness is the whole property: unforgettableness, not accuracy. Two
-tests:
+**Q11. The positioning one-liner.** Distil the positioning statement into something a
+stranger understands in one read, and that could sit at the top of the
+website. Keep the category and the benefit. Drop the competitor and the
+constriction - you do not name enemies on your own homepage.
+
+Short. If it needs a second clause it is not distilled yet. Offer 3-4
+candidates built from the positioning statement, and check each one still says what
+category the company is in - a one-liner that could describe four other
+companies has distilled away the position along with the words.
+
+**Q12. The zinger - the tagline.** Not a description of the product. The line
+that carries the feeling: "Think Different", "Keep Thinking", "Do the
+Impossible". This is the mind virus - the thing the market repeats when you
+are not in the room. Stickiness is the whole property: unforgettableness, not
+accuracy or completeness.
+
+Three tests:
 
 - Would a customer, partner, or podcaster actually *say* it unprompted? If
   only you say it, the market reads it as suspect.
+- Does it rhyme with the archetype? Every word is a tell. Check this again at
+  Phase 5 once the archetype is picked, and fix whichever of the two is wrong.
 - Is there an existing term you should be **first in line** for instead of
   coining your own? A neutral term someone else coined that is becoming a
   market beats a clever term nobody adopts.
 
 Offer 3-4 candidates generated from their answers and the research white
-space; let them pick or write their own.
+space; let them pick or write their own. A company can carry more than one
+zinger doing different jobs - the architecture caps key messages at three to
+five, not sound bites at one.
 
 ## Phase 5 - Brand (minutes 12-13.5)
 
-**Q12. Archetype.** Run the picker in `references/archetypes.md`. Propose one
+**Q13. Archetype.** Run the picker in `references/archetypes.md`. Propose one
 placement with reasoning drawn from the answers so far, then let the founder
 override. Output: the archetype, its driver, and three more rows.
 
@@ -232,11 +268,11 @@ identical claims, a distinct public voice from the founder is often the only
 differentiator that cannot be copied. Capture it as one sentence: the
 irreversible question this founder is publicly answering.
 
-**Q13. Minimum viable proof.** What is the smallest real thing that makes the
+**Q14. Minimum viable proof.** What is the smallest real thing that makes the
 position credible on day one? A launch needs only a sliver - one named
 customer, one number, one shipped artifact. Name it and date it.
 
-**Q14. The 90-day window.** Three proofs, each with: what ships, what it
+**Q15. The 90-day window.** Three proofs, each with: what ships, what it
 proves, target date, announcement type (customer, product, fundraise, data,
 partner). Sequence them so each is louder than the last.
 
@@ -247,7 +283,8 @@ track and a public track and say so. A 90-day window with nothing sayable in
 it produces a lull into irrelevance by default.
 
 **The skeptic pass - do not skip.** Play the buyer who fact-checks. For each
-factual claim in the statement, the key messages and the elevator story, check
+factual claim in the positioning statement, the one-liner, the key messages and the
+elevator story, check
 against what is publicly visible: their site, the research findings. Two
 verdicts:
 
@@ -278,5 +315,5 @@ Then:
   `/positioning`, any of you runs it once more and it will compile." Do not
   show a partial pack.
 
-Close by telling the founder their verbatim statement is preserved and will be
+Close by telling the founder their verbatim positioning statement is preserved and will be
 shown next to the final version at compile.
