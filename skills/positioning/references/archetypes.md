@@ -2,65 +2,93 @@
 
 Products get copied overnight; the logical argument for a brand keeps
 shrinking. Feel is the durable differentiator. The archetype gives the
-position a feel — one archetype, not three.
+position a feel - one archetype, not three.
 
-## Step 1 — the core promise
+This is the wheel from the framework: four core motivations, twelve
+archetypes, and twelve drivers. The **driver** is the middle ring. It is not
+decoration - it is the TRIGGERS row of the message architecture, so picking an
+archetype fills two rows at once.
 
-Ask: "At its core, what does your brand promise people?" Four options:
+## The wheel
 
-| Quadrant | The promise | Archetypes |
-|---|---|---|
-| **Structure** | safety, order, things under control | Caregiver · Ruler · Creator |
-| **Connection** | belonging, joy, being understood | Everyman · Lover · Jester |
-| **Mastery** | change, power, the impossible done | Hero · Outlaw · Magician |
-| **Freedom** | understanding, honesty, open horizons | Innocent · Sage · Explorer |
+| Core motivation | Archetype | Driver (trigger) | The promise | Voice | Shadow - never be |
+|---|---|---|---|---|---|
+| **Provide structure** | Caregiver | Service | "You're protected." | Warm, reassuring, plain | Smothering. Reassuring so hard it reads as hiding something. |
+| | Ruler | Control | "We set the standard." | Authoritative, precise, premium | Tyrant. Copy that implies the buyer is lucky to be accepted. |
+| | Artist | Innovation | "Build something that lasts." | Imaginative, craft-proud | Precious. Craft talk that never says what the thing does. |
+| **Spiritual journey** | Innocent | Safety | "It's simple and good." | Clear, optimistic, unhurried | Naive. Simplicity that reads as not having thought it through. |
+| | Sage | Knowledge | "We understand it deepest." | Precise, evidence-first | Pedantic. Correct and unreadable. |
+| | Explorer | Freedom | "Go further." | Independent, restless | Aimless. Motion with no destination. |
+| **Connect to others** | Everyman | Belonging | "This is for people like us." | Plain, unpretentious | Bland. So normal it is invisible. |
+| | Jester | Pleasure | "Don't take it all so seriously." | Playful, quick | Flippant. Jokes where the buyer wanted an answer. |
+| | Lover | Intimacy | "You'll love this." | Warm, sensory | Creepy. Intimacy nobody asked for. |
+| **Leave a mark** | Outlaw | Liberation | "Break the old way." | Defiant, unfiltered | Reckless. Defiance that reads as risk to a buyer with a compliance team. |
+| | Magician | Power | "Watch this become real." | Visionary, a touch of wonder | Snake oil. Wonder with no mechanism. |
+| | Hero | Mastery | "Rise to it." | Bold, direct, motivating | Bullying. Making the buyer feel inadequate. |
 
-## Step 2 — pick one of three
+The framework deck renders the second motivation as "Espiritual Journey". That
+is a typo in the source. Use "Spiritual journey".
 
-**Structure**
+## Where the AI companies sit
 
-- **Caregiver** — "you're protected." Voice: warm, reassuring. (Anthropic
-  wears this in AI: safety, safety, safety.)
-- **Ruler** — "we set the standard." Voice: authoritative, premium.
-- **Creator** — "build something that lasts." Voice: imaginative,
-  craft-proud. (OpenAI's creative arc — "reimagined with ChatGPT".)
+These are the placements from the framework, and they are the calibration set.
+Use them to sanity-check a proposed placement.
 
-**Connection**
+- **Anthropic → Innocent** (driver: safety). Not Caregiver. The promise is that
+  the thing is simple and good, not that you are being looked after.
+- **Cognition → Sage** (knowledge).
+- **OpenAI → Explorer** (freedom). Not Artist, despite the "reimagined" copy.
+- **Cursor → Magician** (power). "Series A and magic."
+- **Lovable → Lover** (intimacy). It is in the name.
 
-- **Everyman** — "this is for people like us." Voice: plain, unpretentious.
-- **Lover** — "you'll love this." Voice: warm, sensory. (Lovable — it's in
-  the name.)
-- **Jester** — "don't take it all so seriously." Voice: playful, quick.
+## Step 1 - the core motivation
 
-**Mastery**
+Ask: "At its core, what does your brand promise people?" Four options, one
+line each:
 
-- **Hero** — "rise to it." Voice: bold, direct, motivating.
-- **Outlaw** — "break the old way." Voice: defiant, unfiltered. (Robinhood,
-  in a regulated industry — note the price below.)
-- **Magician** — "watch this become real." Voice: visionary, a touch of
-  wonder. (Cursor announcing a funding round as "Series A and magic".)
+- **Provide structure** - safety, order, things under control.
+- **Spiritual journey** - understanding, honesty, open horizons.
+- **Connect to others** - belonging, joy, being understood.
+- **Leave a mark** - change, power, the impossible done.
 
-**Freedom**
+## Step 2 - propose, then let them override
 
-- **Innocent** — "it's simple and good." Voice: clear, optimistic.
-- **Sage** — "we understand it deepest." Voice: precise, evidence-first.
-- **Explorer** — "go further." Voice: independent, restless.
+Do not just offer three and wait. Read back what the session already produced
+- the value proposition, the ONLYness statement, the zinger, the enemy - and
+**propose one archetype with the reasoning**, then offer the other two in the
+motivation as live alternatives.
 
-## Step 3 — one voice line
+Placement is a judgement call made from evidence, the same way the framework
+places Anthropic and OpenAI on the wheel. Make the judgement, show your work,
+and let the founder overrule you.
 
-Write one sentence for the pack: "Launch copy should sound [voice traits],
-never [the opposite]." Every headline, banner, and announcement should
-reinforce the archetype — the felt promise and the stated position must point
-the same way.
+## Step 3 - fill four rows, not one
 
-## Notes
+Picking the archetype gives you the BRAND half of the message architecture
+almost for free. Draft all four and show them together for one confirmation:
 
-- **Shadow check.** Each archetype has a failure mode: Lover turns creepy,
-  Ruler turns tyrant, Outlaw turns reckless, Magician turns snake oil,
-  Caregiver turns smothering. Add one "never be" line to guard it.
+- **Archetype** - the name plus the promise, one line.
+- **Personality** - three adjectives. Traits, not aspirations.
+- **Voice** - one sentence: "Launch copy should sound [traits], never
+  [shadow]."
+- **Triggers** - the driver from the wheel, plus the one or two secondary
+  emotional levers this buyer actually responds to. A treasurer buying a bank
+  responds to control and safety; a developer responds to freedom and mastery.
+
+## Checks before you move on
+
+- **Shadow check.** Write the "never be" line from the table. Every archetype
+  fails in a specific direction and the copy will drift there by default.
+- **Rhyme check.** Every word is a tell. "Reimagined" is Artist; "magic" is
+  Magician; "safe" is Innocent; "standard" is Ruler. Check the zinger and the
+  positioning statement against the archetype. If they point at different
+  quadrants, one of them is wrong - say which and fix it.
+- **Authority check.** Ruler, Sage and Magician all claim standing. If the
+  company is pre-launch or pre-revenue, the claim has to be sourced from
+  something that exists today (a standard they publish, a method, a proof)
+  rather than from scale, history or volume. Otherwise the archetype is a lie
+  the copy will keep telling.
 - **Regulated industries.** The wheel still applies; the dominant emotional
-  trigger is usually trust. Outlaw is possible — Robinhood proved it — but
-  you pay for it with the regulator. Pick deliberately, not accidentally.
-- **Every word is a tell.** "Reimagined" is Creator; "magic" is Magician;
-  "safe" is Caregiver. Check the mind virus against the archetype — they must
-  rhyme.
+  trigger is usually safety or control. Outlaw is possible - Robinhood proved
+  it - but you pay for it with the regulator. Pick deliberately, not
+  accidentally.

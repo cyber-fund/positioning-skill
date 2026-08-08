@@ -1,19 +1,28 @@
 # The 15-minute session
 
 One founder, alone. Gut answers. If other founders will run this too, they must
-not see this founder's answers first — independent answers are the whole point
+not see this founder's answers first - independent answers are the whole point
 of compile.
+
+The order is fixed and it is load-bearing: **target market → category → USP →
+position**. Position is rooted in competitive advantage, so it cannot be
+written before the USP exists. A statement written earlier is a slogan
+reverse-engineered into a strategy.
 
 Phase budgets assume a 15-minute total. Keep momentum: if the founder
 deliberates past a minute on a question, take their leaning, mark it
 `low-confidence` in the answers file, and move on.
 
-## Phase 0 — Setup (minutes 0–2)
+Where an interactive question tool is available, batch up to four *related*
+forced choices into one round to protect the budget. Never batch in plain-text
+mode.
+
+## Phase 0 - Setup (minutes 0-2)
 
 Ask in one round:
 
 1. Company name, your name, your role.
-2. What do you do, in 2–3 plain sentences?
+2. What do you do, in 2-3 plain sentences?
 3. Stage and team size.
 4. A URL, deck, or doc worth reading (optional).
 5. Solo, or will co-founders run this too? How many?
@@ -21,94 +30,133 @@ Ask in one round:
 Then immediately:
 
 - Launch competitive research in the background per `references/research.md`.
-  Do not wait for it.
-- If a URL or file was given, skim it fast — product, claimed differentiators,
-  current messaging. Two minutes max, in parallel with research if possible.
+  Do not wait for it. It is needed at Phase 2, not Phase 4, so it has the
+  target-market phase to run in.
+- If a URL or file was given, skim it fast - product, claimed differentiators,
+  **and the exact current headline copy, quoted verbatim**. You will audit that
+  copy against the table-stakes list in Phase 2. Two minutes max, in parallel
+  with research.
 
-## Phase 1 — Category (minutes 2–5)
+## Phase 1 - Target market (minutes 2-4)
 
-**Q1. The maturity test.** "When your ideal buyer goes shopping for this, can
-they name the obvious choice?" Options:
+The market you wish to serve. Customers and potential customers.
 
-- They name a clear leader, probably a number two — mature category.
-- They name a few players but no de facto choice — forming category.
-- They can't name anyone; they don't know what to ask for — unformed, white space.
+**Q1. Who exactly are you speaking to?** A buyer and a segment, not
+"companies" and not "fintechs". Push for a role plus a qualifier: the head of
+treasury at a licensed SEA payment company, not "payments businesses".
 
-Maturity is the number of credible players and the degree of competition — not
+**Q2. Who are you *intentionally* ignoring?** The no is a deeper yes to the
+person you actually serve. Do not accept "everyone else" - get a named segment
+they could plausibly serve but won't.
+
+**Q3. The pressure probe.** "Which off-profile deal or user are you chasing
+*right now* under growth pressure that your own answer just ruled out?" Every
+team has one. Naming it is the point; it goes in the pack.
+
+If the founder says there is none, do not accept it as a virtue. Pre-launch
+companies have no pressure because they have no growth. Ask when the pressure
+arrives and name the nearest miss already in the pipeline.
+
+## Phase 2 - Category (minutes 4-7)
+
+The group of peers in which the company belongs.
+
+**Research joins here.** Before Q4, show a compact picture: the 3-5 closest
+players and the word each one owns, what ALL of them say (table stakes -
+banned from every artifact), what NONE of them say (white space), and which
+single axis the current leader owns. Ask "anything wrong or missing?" once,
+briefly. If research has not returned, continue and fold it in at compile.
+
+**The live-copy audit - do not skip.** Take the verbatim headline copy from
+Phase 0 and mark every line that appears on the table-stakes list, and every
+line that restates a competitor's owned axis in weaker words. Show the founder
+their own copy with the marks on it. This is usually the most useful ninety
+seconds of the session, and it makes the rest of the exercise concrete.
+
+**Q4. The maturity test.** "When your ideal buyer goes shopping for this, can
+they name the obvious choice?"
+
+- They name a clear leader, probably a number two - mature category.
+- They name a few players but no de facto choice - forming category.
+- They can't name anyone; they don't know what to ask for - unformed, white space.
+
+Maturity is the number of credible players and the degree of competition - not
 how many people have heard of the space.
 
-**Q2. The path.** Route by Q1 but present all three honestly, cost included:
+**Q5. The path.** Route by Q4 but present all three honestly, cost included:
 
-- **Compete** in the existing category — "we're the better version of the thing
+- **Compete** in the existing category - "we're the better version of the thing
   you already buy." Zero education cost; you fight on the leader's scoreboard.
   Categories converge to a two-horse race, so a versus-position can raise both
   boats: being the named challenger to a big brand buys you their mindshare.
-- **Reframe** the category — "you're buying the right thing but judging it by
+- **Reframe** the category - "you're buying the right thing but judging it by
   the wrong standard." Keeps the no-education advantage and escapes the
   leader's scoreboard, but demands real discipline: you must give something up
   and will lose some deals by design.
-- **Create** a new category — "the thing you're trying to buy doesn't exist
+- **Create** a new category - "the thing you're trying to buy doesn't exist
   yet." Largest ceiling, heaviest education tax. The fastest way to never
   achieve lift if the timing or the framing is off.
 
 Then one path-specific follow-up:
 
-- Compete → **Who is the leader, and why are they unfit to lead?** Specific —
-  not "we have better tech".
+- Compete → **Who is the leader, and why are they unfit to lead?** Specific -
+  not "we have better tech". Apply status arbitrage now, not at the statement:
+  if the honest answer is a player whose owned axis this company cannot win,
+  say so and offer a bigger enemy or the old way of doing things instead.
 - Reframe → **What is the new axis?** What does "good" actually mean that the
-  current standard misses — and what do you give up by optimizing for it?
+  current standard misses - and what do you give up by optimizing for it?
 - Create → two checks, both mandatory:
   1. **Pick your fight.** Category creators polarize with the status quo.
      Which existing category are you declaring insufficient?
-  2. **Category of one is failure.** Name 2–3 players you would *want* inside
+  2. **Category of one is failure.** Name 2-3 players you would *want* inside
      your category within a year. If nobody else could join, it's not a
-     category — it's a feature.
+     category - it's a feature.
 
 For the create path, record the narrative arc for the pack: the world changed →
 there's a new problem → no existing category suffices → our aha → the solution
 → we're the first but not the last → this is the next big thing.
 
-## Phase 2 — Community (minutes 5–7)
+**Q6. The compass.** Name the axis the leader owns, and the axis this company
+introduces. Then place the named players and this company on both. Two axes,
+real competitors, plotted - not adjectives. The useful output is the empty
+quadrant.
 
-**Q3. Speaking to / ignoring.** Two parts:
+If the company's own axis is the same as the leader's, the category answer is
+wrong. Go back to Q5.
 
-- Who exactly are you speaking to? A buyer and a segment, not "companies".
-- Who are you *intentionally* ignoring? The no is a deeper yes to the person
-  you actually serve. Do not accept "everyone else" — get a named segment they
-  could plausibly serve but won't.
+## Phase 3 - USP (minutes 7-10)
 
-**Q3b. The pressure probe.** "Which off-profile deal or user are you chasing
-*right now* under growth pressure that your own answer just ruled out?" Every
-team has one. Naming it is the point; it goes in the pack.
+The competitive advantage the position will be rooted in. Nothing here is a
+slogan yet.
 
-## Phase 3 — The logical spine (minutes 7–10)
-
-**Q4. What is it?** One sentence, in category words a buyer would use. Usually
-derivable from Phase 1 — confirm rather than re-ask.
-
-**Q5. Why does it matter — the So-what drill.** Take their claimed benefit and
+**Q7. Why does it matter - the So-what drill.** Take their claimed benefit and
 ask "so what?" up to three times, until they hit a wall they cannot go past.
-The wall is the value proposition. Record the chain, not just the wall.
+The wall is the **value proposition**: the key benefit promised to the most
+important customers. Record the chain, not just the wall.
 
-**Q6. Why you, and why now?**
+**Q8. Why you, and not the alternative?** The differentiated edge that is
+*relevant*. A differentiator nobody cares about is not a differentiator. Test
+it twice:
 
-- Why you and not an alternative — the differentiated edge that is *relevant*.
-  A differentiator nobody cares about is not a differentiator.
-- Why now — what changed in the world that makes this urgent? This is the
-  irreversible moment: the one-way door the industry just walked through. It
-  anchors the worldview, and for a category creator it is where the story
-  starts.
+- Is it in the white space, or is it table stakes the founder believes is
+  special? Check it against the research.
+- Is it structural or copyable? An edge a competitor can ship next quarter is a
+  feature, not a USP.
 
-## Phase 4 — Statement and mind virus (minutes 10–12)
+**Q9. Why now?** What changed in the world that makes this urgent. This is the
+irreversible moment: the one-way door the industry just walked through. It
+anchors the worldview, and for a category creator it is where the story starts.
 
-Research joins here if it is back. Show a compact picture: the 3–5 closest
-players and the word each one owns, what ALL of them say (table stakes —
-banned from the statement), what NONE of them say (white space), and 1–2
-proposed axes where this company can be the most extreme. Ask "anything wrong
-or missing?" once, briefly. If research is not back, continue; fold it in at
-compile.
+Push back on a "why now" that is really a "why ever". If the same sentence was
+true three years ago, it is not an irreversible moment.
 
-**Q7. The statement.** Template depends on path:
+## Phase 4 - Position (minutes 10-12)
+
+Now, and only now, the statement. It articulates the differentiated role in
+the industry and the ultimate customer relevance, and it is derived from
+Phase 3 - not invented here.
+
+**Q10. The statement.** Template depends on path:
 
 - Compete / Reframe: **"We are the ONLY [category] that [delivers X], unlike
   [competitor], which only [delivers Y]."**
@@ -116,18 +164,29 @@ compile.
   a shelf life: when others join and someone starts redefining "best", drop
   it. Note this in the pack.
 
-The founder writes it — gut, under 30 words. Then two checks:
+X comes from Q7 and Q8. If X is not traceable to the value proposition or the
+USP, the statement is decoration - reject it and go back.
 
-- **Status arbitrage.** The competitor you name is on stage with you. Never
-  elevate a low-status brand by naming it. If the named competitor is beneath
-  the position, pick a bigger enemy — or name the old way of doing things
-  instead of a company.
+The founder writes it - gut, under 30 words. Then two checks:
+
+- **Status arbitrage.** The competitor you name is on stage with you. On the
+  **compete** path, never elevate a low-status brand by naming it: if the named
+  competitor is beneath the position, pick a bigger enemy, or name the old way
+  of doing things instead of a company.
+  This rule inverts on the **reframe** path. There, naming smaller players is
+  correct when the point is that they are a different *kind* of thing - "they
+  wrap a bank, we are a bank" gains status rather than losing it, because the
+  claim is about category, not about beating them at their own game. Apply the
+  rule to the path, not reflexively.
+  Check also whether naming a company survives the company's own public-facing
+  constraints (regulators, partners, customers who use that competitor).
 - **Constriction.** The "unlike" clause should constrict the competitor's
   value proposition to the one thing they are limited to. Fair, specific,
   reductive.
 
-**Q8. The mind virus.** "What is the single word or phrase your brand should
-own — sticky enough that the market repeats it without you in the room?" Two
+**Q11. Zingers - the mind virus.** "What is the single word or phrase your
+brand should own - sticky enough that the market repeats it without you in the
+room?" Stickiness is the whole property: unforgettableness, not accuracy. Two
 tests:
 
 - Would a customer, partner, or podcaster actually *say* it unprompted? If
@@ -136,33 +195,79 @@ tests:
   coining your own? A neutral term someone else coined that is becoming a
   market beats a clever term nobody adopts.
 
-Offer 3–4 candidates generated from their answers and the research white
+Offer 3-4 candidates generated from their answers and the research white
 space; let them pick or write their own.
 
-## Phase 5 — Feel and proof (minutes 12–15)
+## Phase 5 - Brand (minutes 12-13.5)
 
-**Q9. Archetype.** Run the two-step picker in `references/archetypes.md`
-(60–90 seconds). Output: one archetype plus a one-line voice instruction.
+**Q12. Archetype.** Run the picker in `references/archetypes.md`. Propose one
+placement with reasoning drawn from the answers so far, then let the founder
+override. Output: the archetype, its driver, and three more rows.
 
-**Q10. The 90-day window of proof.** The market's default is disbelief. A
-launch needs only a sliver of proof, but the 90 days after must compound it —
-rolling thunder, not one bang. Ask for **three proofs**, each with: what
-ships, what it proves, target date, announcement type (customer, product,
-fundraise, data, partner). Sequence them so each is louder than the last.
+**Then derive the rest of the BRAND block and confirm it in one pass.** Do not
+ask these one at a time - draft them from what you already have and show all
+of them together for a single yes/fix:
 
-**The skeptic pass — do not skip.** Play the buyer who fact-checks. For each
-factual claim in the statement and key messages, check against what is
-publicly visible: their site, the research findings. Two verdicts:
+- **Mission** - what the company does every day to achieve its vision. Draft
+  from Q9 and the value proposition.
+- **Personality** - three adjectives, from the archetype.
+- **Voice** - one line, from the archetype and its shadow.
+- **Triggers** - the archetype's driver plus the one or two secondary
+  emotional levers this specific buyer responds to.
+- **Narrative** - the emotionally charged story that convinces and converts.
+  Draft from the category narrative and the irreversible moment. This is the
+  emotional counterpart to the elevator story, which stays dry and factual.
 
-- **Survives** — publicly verifiable today.
-- **Bet** — rewrite as "By [date], ..." and add it to the 90-day plan.
+## Phase 6 - Proof (minutes 13.5-15)
+
+The market's default is disbelief, so competition has shifted from making
+claims to surviving verification. The sequence is: irreversible moment →
+founder point of view → minimum viable proof → the 90-day window → compound
+the motion. Two ways to fail: **death on arrival** (launching with no proof at
+all) and **lull into irrelevance** (one launch, then silence). The brand with
+the most motion feels inevitable, and inevitability follows a power law.
+
+The founder's point of view is a real step, not a flourish. In a market full of
+identical claims, a distinct public voice from the founder is often the only
+differentiator that cannot be copied. Capture it as one sentence: the
+irreversible question this founder is publicly answering.
+
+**Q13. Minimum viable proof.** What is the smallest real thing that makes the
+position credible on day one? A launch needs only a sliver - one named
+customer, one number, one shipped artifact. Name it and date it.
+
+**Q14. The 90-day window.** Three proofs, each with: what ships, what it
+proves, target date, announcement type (customer, product, fundraise, data,
+partner). Sequence them so each is louder than the last.
+
+Check announceability. A proof the company cannot talk about publicly is a
+milestone, not a proof. If the loudest items are confidential - a regulatory
+filing, a term sheet, a stealth customer - split the table into a private
+track and a public track and say so. A 90-day window with nothing sayable in
+it produces a lull into irrelevance by default.
+
+**The skeptic pass - do not skip.** Play the buyer who fact-checks. For each
+factual claim in the statement, the key messages and the elevator story, check
+against what is publicly visible: their site, the research findings. Two
+verdicts:
+
+- **Survives** - publicly verifiable today.
+- **Bet** - rewrite as "By [date], ..." and add it to the 90-day plan.
+
+Two failure modes to name explicitly when you hit them:
+
+- A claim that is **true by construction** (being the only member of a category
+  you just named) survives the check but carries no evidentiary weight. Say so.
+- A claim whose mechanism does not exist (a promise about future behaviour with
+  no contract, policy or structure behind it) is a bet, and the proof is
+  building the mechanism. Put the mechanism in the 90-day table.
 
 Never delete a claim silently; show the founder every rewrite.
 
 ## Output
 
 Write `positioning/answers-<founder-name>.md` from
-`assets/answers-template.md` — always, even solo.
+`assets/answers-template.md` - always, even solo.
 
 Then:
 
