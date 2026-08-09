@@ -1,8 +1,6 @@
 # {Company} - Positioning
 
-*Compiled {date}. This document is timestamped on purpose: it is the dated
-record of the worldview and the claims. Corrections append; they do not
-erase.*
+*Compiled {date}.*
 
 ## The three lines
 
