@@ -66,9 +66,6 @@ another.
 | **Zingers** | {The tagline. A repeatable, memorable sound bite that ignites the narrative in people's minds - "Think Different", "Keep Thinking", "Do the Impossible". Carries the feeling, not the feature set.} |
 | **Narrative** | {The emotionally charged story that convinces and converts prospects. The counterpart to the elevator story: same facts, told to move someone.} |
 
-This table is the script. Announcements, first tweets, partner co-marketing,
-new-hire posts, the website: on message, or unshipped.
-
 **Banned from every artifact** - table stakes shared with the competitive set:
 {list from research}. Plus the standing list: innovative, cutting-edge,
 world-class, unique, seamless, revolutionary.
