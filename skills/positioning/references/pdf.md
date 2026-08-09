@@ -19,17 +19,18 @@ Tokens, and what goes in them:
 | Token | Content |
 |---|---|
 | `{{COMPANY}}` `{{DATE}}` | Company name; compile date |
-| `{{DRAFT_BADGE}}` | `<div class="draft">Draft - not confirmed by founders</div>` when relevant, otherwise empty |
+| `{{DRAFT_BADGE}}` | `<span class="pill red">Draft - not confirmed by founders</span>` when relevant, otherwise `<span class="pill green">Final</span>` |
 | `{{POSITIONING_STATEMENT}}` `{{ONE_LINER}}` `{{ZINGER}}` | The three lines, plain text |
 | `{{STATEMENT_NOTE}}` `{{ONE_LINER_NOTE}}` `{{ZINGER_NOTE}}` | One line each on what the line does or does not carry. Empty string if nothing to say |
 | `{{TARGET_MARKET}}` … `{{NARRATIVE}}` | One per architecture row. `{{ONE_LINER}}` appears twice, in the three lines and in the table |
-| `{{KEY_MESSAGES}}` | `<ol><li>…</li></ol>`, three to five |
+| `{{CATEGORY}}` | The category, then the path as a pill. The pill text is one of exactly three, verbatim: `Compete in category`, `Redefine category`, `Create new category`. Do not shorten them to compete/reframe/create in output - that shorthand is for the session script, not for the reader |
+| `{{KEY_MESSAGES}}` | `<ol><li>…</li></ol>`, three to five. Append `<span class="pill yellow">bet</span>` to any message that did not survive the skeptic pass |
 | `{{BANNED_WORDS}}` | Comma-separated table-stakes list from research |
-| `{{CATEGORY_BLOCK}}` `{{COMPASS_BLOCK}}` `{{COMMUNITY_BLOCK}}` `{{WORLDVIEW_BLOCK}}` | HTML fragments, usually `<ul>` or `<div class="kv">` |
+| `{{CATEGORY_BLOCK}}` `{{COMPASS_BLOCK}}` `{{COMMUNITY_BLOCK}}` `{{WORLDVIEW_BLOCK}}` | HTML fragments. Use `<ul class="clean">` with `<span class="k-inline">Label:</span>` leading each item |
 | `{{MVP}}` | Minimum viable proof plus its date |
 | `{{PROOF_TABLES}}` | One or two `<table class="grid">`. Two when the plan is split public/private |
-| `{{VERIFICATION_TABLE}}` | `<table class="grid">`. Use `<td class="verdict-ok">Survives</td>` and `<td class="verdict-bet">Bet</td>` so the verdicts colour correctly |
-| `{{OPEN_DECISIONS}}` | `<ol>` with an owner and a date per item |
+| `{{VERIFICATION_TABLE}}` | `<table class="grid">`. Verdicts are pills, not plain cells: `<span class="pill green">Survives</span>`, `<span class="pill yellow">Bet</span>`, `<span class="pill red">Fails</span>`, `<span class="pill gray">Not falsifiable</span>` |
+| `{{OPEN_DECISIONS}}` | `<ol class="clean">` with an owner and a date per item |
 
 Rules while filling it:
 

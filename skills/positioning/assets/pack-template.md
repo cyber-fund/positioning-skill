@@ -47,7 +47,7 @@ another.
 | | |
 |---|---|
 | **Target market** | {The market you serve. A buyer and a segment - a role plus a qualifier, not an industry.} |
-| **Category** | {The group of peers you belong to} - path: {compete / reframe / create} |
+| **Category** | {The group of peers you belong to} - {Compete in category / Redefine category / Create new category} |
 | **Position** | {Your differentiated role in the industry and your ultimate customer relevance, in one sentence. Rooted in the competitive advantage below. This is the positioning statement.} |
 | **Positioning one-liner** | {The distilled, external version. Website headline. Category plus benefit, no competitor.} |
 | **Value proposition** | {The key benefit you promise your most important customers - the wall the So-what drill hit} |
@@ -79,7 +79,7 @@ only if there was no existing copy to audit.}
 
 ## Category
 
-- **Path:** {compete / reframe / create} - "{narrative line}"
+- **Path:** {Compete in category / Redefine category / Create new category} - "{narrative line}"
 - **What we give up:** {}
 - {compete → **The leader and why unfit:** ...}
 - {reframe → **The new axis:** what "good" actually means ...}
