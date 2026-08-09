@@ -1,10 +1,10 @@
 ---
 name: positioning
-description: Run a 15-minute forced-choice positioning session for a startup. Work in order - target market, then category, then USP, then the position that derives from it. Produces the full message architecture (target market, category, position, positioning one-liner, value proposition, key messages, elevator story, mission, archetype, personality, voice, triggers, zingers, narrative), three distinct lines (internal positioning statement, external one-liner, tagline), a brand archetype off the twelve-archetype wheel, and a 90-day window of proof. Each co-founder runs it solo; the skill then compiles all answers, surfaces contradictions, and forces decisions. Use when a company needs positioning, messaging, category strategy, a value proposition, brand voice, or founder alignment on "why us".
+description: Run a 15-minute forced-choice positioning session for a startup. Work in order - target market, then category, then USP, then the position that derives from it. Produces the full message architecture (target market, category, position, positioning one-liner, value proposition, key messages, elevator story, mission, archetype, personality, voice, triggers, zingers, narrative), three distinct lines (internal positioning statement, external one-liner, tagline), a brand archetype off the twelve-archetype wheel, and a 90-day window of proof. Outputs both a markdown pack and a styled PDF of the message architecture. Each co-founder runs it solo; the skill then compiles all answers, surfaces contradictions, and forces decisions. Use when a company needs positioning, messaging, category strategy, a value proposition, brand voice, or founder alignment on "why us".
 license: MIT
 metadata:
   author: "Stepan Gershuni, cyber.fund"
-  version: "3.0.0"
+  version: "3.1.0"
 ---
 
 # Positioning
@@ -59,6 +59,12 @@ they discover their position.
 **Files.** All artifacts live in `positioning/` under the current working
 directory (create it if needed). Never overwrite another founder's answers
 file.
+
+**Two outputs, always.** Whenever you write `positioning/positioning.md`, also
+produce `positioning/positioning.html` and `positioning/positioning.pdf` per
+`references/pdf.md`. The markdown is the working document and the source of
+truth; the PDF is what actually gets read and forwarded. Regenerate the PDF
+from the markdown every time the pack changes, and never hand-edit it.
 
 ## Which moment is this?
 
@@ -116,5 +122,7 @@ need.
 - `references/research.md` - competitor research briefs and timebox
 - `references/archetypes.md` - the twelve-archetype wheel and the 90-second picker
 - `references/compile.md` - merge co-founder answers, force tiebreaks, emit the pack
+- `references/pdf.md` - fill the HTML, convert to PDF, verify it rendered
 - `assets/pack-template.md` - template for `positioning/positioning.md`
+- `assets/pack-template.html` - template for the PDF, styled after the framework's architecture slide
 - `assets/answers-template.md` - template for per-founder answers files

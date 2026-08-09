@@ -318,8 +318,9 @@ Write `positioning/answers-<founder-name>.md` from
 Then:
 
 - **Solo founder:** generate `positioning/positioning.md` from
-  `assets/pack-template.md` now. Save research, if any, to
-  `positioning/research.md` with source links and a retrieval date.
+  `assets/pack-template.md` now, then the PDF per `references/pdf.md`. Save
+  research, if any, to `positioning/research.md` with source links and a
+  retrieval date.
 - **Team:** say: "Your answers are saved. When each co-founder has run
   `/positioning`, any of you runs it once more and it will compile." Do not
   show a partial pack.

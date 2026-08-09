@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{COMPANY}} - Positioning</title>
+<style>
+  /* Self-contained on purpose: a PDF renderer may be offline, so no webfonts,
+     no external stylesheets, no images. System stack only. */
+  @page { size: A4; margin: 16mm 14mm 14mm 14mm; }
+
+  :root{
+    --ink:#16202a;
+    --muted:#5b6b7a;
+    --rule:#c9dae6;
+    --tint:#d7edf8;      /* positioning rows */
+    --tint-alt:#e6f4fb;  /* alternating positioning rows */
+    --accent:#1a8fb8;    /* rails, brackets */
+    --warn:#b4451f;
+  }
+
+  *{ box-sizing:border-box; }
+  html,body{ margin:0; padding:0; }
+  body{
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;
+    color:var(--ink); font-size:10pt; line-height:1.38;
+    -webkit-print-color-adjust:exact; print-color-adjust:exact;
+  }
+
+  h1{ font-size:30pt; font-weight:300; letter-spacing:-.6px; margin:0 0 2mm; }
+  h2{ font-size:20pt; font-weight:300; letter-spacing:-.3px; margin:0 0 5mm; }
+  h3{ font-size:11pt; font-weight:700; margin:7mm 0 2mm; text-transform:uppercase; letter-spacing:.6px; color:var(--accent); }
+  p{ margin:0 0 3mm; }
+  .meta{ color:var(--muted); font-size:9pt; margin-bottom:8mm; }
+  .page{ page-break-before:always; }
+  .note{ color:var(--muted); font-size:8.6pt; font-style:italic; margin-top:2mm; }
+  .draft{ display:inline-block; border:1px solid var(--warn); color:var(--warn);
+          font-size:8pt; font-weight:700; letter-spacing:.8px; text-transform:uppercase;
+          padding:1mm 2.5mm; border-radius:2px; margin-bottom:4mm; }
+
+  /* ---------- the three lines ---------- */
+  .line{ border-left:3px solid var(--accent); padding:0 0 0 5mm; margin:0 0 7mm; }
+  .line .who{ font-size:8.5pt; text-transform:uppercase; letter-spacing:1px; color:var(--accent); font-weight:700; }
+  .line .say{ font-size:15pt; line-height:1.35; font-weight:400; margin:1.5mm 0; }
+  .line .say.small{ font-size:13pt; }
+
+  /* ---------- message architecture (slide 9) ---------- */
+  /* A block must never split: a half-drawn bracket rail looks broken, and an
+     orphaned row reads as a different section. If both blocks cannot share a
+     page they cleanly become one page each. */
+  .block{ display:grid; grid-template-columns:1fr 13mm; gap:0; margin-bottom:3mm;
+          break-inside:avoid; page-break-inside:avoid; }
+  table.arch{ width:100%; border-collapse:collapse; }
+  table.arch tr{ break-inside:avoid; page-break-inside:avoid; }
+  table.arch td{ vertical-align:top; padding:2.2mm 3mm; }
+  table.arch td.k{
+    width:34mm; text-align:right; white-space:nowrap;
+    font-weight:800; font-size:9pt; letter-spacing:.3px; text-transform:uppercase;
+  }
+  table.arch td.v{ font-size:9.6pt; }
+  .positioning table.arch tr{ background:var(--tint); }
+  .positioning table.arch tr:nth-child(even){ background:var(--tint-alt); }
+  .brand table.arch tr{ background:#fff; border-bottom:.4pt solid var(--rule); }
+  .brand table.arch tr:first-child{ border-top:.4pt solid var(--rule); }
+
+  /* vertical rail with bracket ticks, as on the slide */
+  .rail{ position:relative; }
+  .rail span{
+    position:absolute; top:50%; left:50%;
+    transform:translate(-50%,-50%) rotate(180deg);
+    writing-mode:vertical-rl; text-orientation:mixed;
+    font-size:11pt; font-weight:800; letter-spacing:1.5px; color:var(--accent);
+  }
+  .rail::before{
+    content:""; position:absolute; left:2mm; top:2mm; bottom:2mm;
+    border-left:1.2pt solid var(--accent);
+    border-top:1.2pt solid var(--accent); border-bottom:1.2pt solid var(--accent);
+    width:2mm;
+  }
+
+  .banned{ font-size:8.6pt; color:var(--muted); margin-top:1mm; break-before:avoid; page-break-before:avoid; }
+  .banned b{ color:var(--ink); }
+
+  /* ---------- generic tables ---------- */
+  table.grid{ width:100%; border-collapse:collapse; font-size:9.2pt; margin:2mm 0 4mm; }
+  table.grid th{ text-align:left; background:var(--tint); font-size:8.4pt; text-transform:uppercase;
+                 letter-spacing:.5px; padding:2mm 2.5mm; border:.4pt solid var(--rule); }
+  table.grid td{ padding:2mm 2.5mm; border:.4pt solid var(--rule); vertical-align:top; }
+  table.grid td.verdict-bet{ color:var(--warn); font-weight:700; white-space:nowrap; }
+  table.grid td.verdict-ok{ color:#1d7a4d; font-weight:700; white-space:nowrap; }
+
+  ul{ margin:0 0 3mm; padding-left:5mm; }
+  li{ margin-bottom:1.2mm; }
+  .kv{ margin:0 0 2mm; } .kv b{ display:inline-block; min-width:38mm; }
+  .internal{ border-top:2pt solid var(--warn); padding-top:3mm; }
+</style>
+</head>
+<body>
+
+<!-- ============ 1. COVER + THE THREE LINES ============ -->
+<h1>{{COMPANY}}</h1>
+<h2>Positioning</h2>
+<div class="meta">Compiled {{DATE}}. Timestamped on purpose: this is the dated record of the worldview and the claims. Corrections append; they do not erase.</div>
+{{DRAFT_BADGE}}
+
+<h3>The three lines</h3>
+<p class="note">Three sentences, three jobs, three audiences. Do not use one where another belongs.</p>
+
+<div class="line">
+  <div class="who">Positioning statement - internal, never published</div>
+  <div class="say">{{POSITIONING_STATEMENT}}</div>
+  <div class="note">{{STATEMENT_NOTE}}</div>
+</div>
+
+<div class="line">
+  <div class="who">Positioning one-liner - external, website headline</div>
+  <div class="say">{{ONE_LINER}}</div>
+  <div class="note">{{ONE_LINER_NOTE}}</div>
+</div>
+
+<div class="line">
+  <div class="who">Zinger - the tagline</div>
+  <div class="say small">{{ZINGER}}</div>
+  <div class="note">{{ZINGER_NOTE}}</div>
+</div>
+
+<!-- ============ 2. MESSAGE ARCHITECTURE ============ -->
+<div class="page">
+<h1 style="font-size:24pt;">Message Architecture</h1>
+<p class="note">The script. Announcements, first tweets, partner co-marketing, new-hire posts, the website: on message, or unshipped.</p>
+
+<div class="block positioning">
+  <table class="arch">
+    <tr><td class="k">Target market</td><td class="v">{{TARGET_MARKET}}</td></tr>
+    <tr><td class="k">Category</td><td class="v">{{CATEGORY}}</td></tr>
+    <tr><td class="k">Position</td><td class="v">{{POSITION}}</td></tr>
+    <tr><td class="k">Positioning one-liner</td><td class="v">{{ONE_LINER}}</td></tr>
+    <tr><td class="k">Value proposition</td><td class="v">{{VALUE_PROP}}</td></tr>
+    <tr><td class="k">Key messages</td><td class="v">{{KEY_MESSAGES}}</td></tr>
+    <tr><td class="k">Elevator story</td><td class="v">{{ELEVATOR_STORY}}</td></tr>
+  </table>
+  <div class="rail"><span>POSITIONING</span></div>
+</div>
+
+<div class="block brand">
+  <table class="arch">
+    <tr><td class="k">Mission</td><td class="v">{{MISSION}}</td></tr>
+    <tr><td class="k">Archetype</td><td class="v">{{ARCHETYPE}}</td></tr>
+    <tr><td class="k">Personality</td><td class="v">{{PERSONALITY}}</td></tr>
+    <tr><td class="k">Voice</td><td class="v">{{VOICE}}</td></tr>
+    <tr><td class="k">Triggers</td><td class="v">{{TRIGGERS}}</td></tr>
+    <tr><td class="k">Zingers</td><td class="v">{{ZINGERS}}</td></tr>
+    <tr><td class="k">Narrative</td><td class="v">{{NARRATIVE}}</td></tr>
+  </table>
+  <div class="rail"><span>BRAND</span></div>
+</div>
+
+<div class="banned"><b>Banned from every artifact</b> - table stakes across the competitive set: {{BANNED_WORDS}}</div>
+</div>
+
+<!-- ============ 3. CATEGORY, COMPASS, COMMUNITY, WORLDVIEW ============ -->
+<div class="page">
+<h1 style="font-size:26pt;">Where we stand</h1>
+
+<h3>Category</h3>
+{{CATEGORY_BLOCK}}
+
+<h3>Compass</h3>
+{{COMPASS_BLOCK}}
+
+<h3>Community</h3>
+{{COMMUNITY_BLOCK}}
+
+<h3>Worldview</h3>
+{{WORLDVIEW_BLOCK}}
+</div>
+
+<!-- ============ 4. PROOF ============ -->
+<div class="page">
+<h1 style="font-size:26pt;">Window of proof</h1>
+<p class="note">The market's default is disbelief. Sequenced as rolling thunder, each announcement louder than the last. Two ways to fail: death on arrival, and lull into irrelevance.</p>
+
+<div class="kv"><b>Minimum viable proof</b> {{MVP}}</div>
+
+{{PROOF_TABLES}}
+</div>
+
+<!-- ============ 5. INTERNAL ============ -->
+<div class="page internal">
+<h1 style="font-size:26pt;">Internal</h1>
+<p class="note">Verification and open work. Strip this page before sharing outside the team.</p>
+
+<h3>Verification log</h3>
+{{VERIFICATION_TABLE}}
+
+<h3>Open decisions and gaps</h3>
+{{OPEN_DECISIONS}}
+</div>
+
+</body>
+</html>

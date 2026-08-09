@@ -79,7 +79,9 @@ Solo founder? You get the final pack right after Step 1 - no Step 2 needed.
 
 ## What you get
 
-A `positioning/` folder in your project with one main document:
+A `positioning/` folder in your project with a working document, plus a styled
+PDF of the message architecture you can actually send to a new hire or an
+agency. The markdown is the source of truth; the PDF is regenerated from it.
 
 - **Three lines, labelled** - the internal positioning statement, the external
   one-liner for your website, and the tagline

@@ -39,8 +39,9 @@ compile is the tiebreaker of record - say so up front.
 
 4. Generate `positioning/positioning.md` from `assets/pack-template.md`,
    including both halves of the message architecture. Run the skeptic pass from
-   the session script on the final positioning statement, the key messages and the elevator
-   story - claims survive or become dated bets in the 90-day plan.
+   the session script on the final positioning statement, the key messages and
+   the elevator story - claims survive or become dated bets in the 90-day plan.
+   Then produce the PDF per `references/pdf.md`.
 
 5. **Draft vs final.** Show every founder's verbatim positioning statement side by side
    with the final, plus 1-2 sentences on what changed and why. Do not soften
