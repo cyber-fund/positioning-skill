@@ -1,11 +1,8 @@
-# {Company} - Positioning
+# {Company} - Positioning exercise
 
 *Compiled {date}.*
 
-## The three lines
-
-Three sentences, three different jobs, three different audiences. Do not
-collapse them into one, and do not use one where another belongs.
+## Positioning Statement, One-liner & Zinger
 
 **Positioning statement** - internal. Never published. Every slot filled.
 
