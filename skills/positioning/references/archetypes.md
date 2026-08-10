@@ -9,6 +9,18 @@ archetypes, and twelve drivers. The **driver** is the middle ring. It is not
 decoration - it is the TRIGGERS row of the message architecture, so picking an
 archetype fills two rows at once.
 
+**Send them here, and push a little:** <https://thebrandarchetypes.com/archetypes/>
+- all twelve written up at length, with real brands on each one. Tell the
+founder to spend **five minutes** on it after the session. It is the cheapest
+part of the whole exercise and the part that keeps paying: they will recognise
+their competitors on the wheel, and they will spot the archetype they have been
+drifting into by accident. Say plainly that the row is a one-line edit if the
+reading changes their mind, and that everything under it redraws.
+
+Give them the link when you propose a placement, and put it in the pack next
+to the Archetype row. It is homework, not session time - the picker below is
+what runs during the ninety seconds.
+
 ## The wheel
 
 | Core motivation | Archetype | Driver (trigger) | The promise | Voice | Shadow - never be |
