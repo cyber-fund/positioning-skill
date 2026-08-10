@@ -1,21 +1,41 @@
 # The 15-minute session
 
-One founder, alone. Gut answers. If other founders will run this too, they must
-not see this founder's answers first - independent answers are the whole point
-of compile.
+One founder at a time, or the founding team sitting in one room answering
+together. Gut answers. There is no merge step afterwards, so whoever is in the
+session owns the answers that come out of it.
 
-The order is fixed and it is load-bearing: **target market → category → USP →
-position**. Position is rooted in competitive advantage, so it cannot be
-written before the USP exists. A statement written earlier is a slogan
-reverse-engineered into a strategy.
+The order is fixed and it is load-bearing: **target market → clients → why
+they chose you → category → USP → position**. Position is rooted in
+competitive advantage, so it cannot be written before the USP exists. The USP
+is rooted in what clients actually say, so it cannot be written before that
+question is asked. A statement written earlier is a slogan reverse-engineered
+into a strategy.
 
 Phase budgets assume a 15-minute total. Keep momentum: if the founder
 deliberates past a minute on a question, take their leaning, mark it
 `low-confidence` in the answers file, and move on.
 
-Where an interactive question tool is available, batch up to four *related*
-forced choices into one round to protect the budget. Never batch in plain-text
-mode.
+## Open input, not multiple choice
+
+**Phase 1 and Phase 3 - market, clients, why they chose you, USP - are
+founder input.** Do not offer candidate answers. Do not put up a menu of
+markets, personas, or differentiators for them to click. Do not draft a
+suggestion "to get them started". Ask the question, shut up, and take their
+words. If an answer is vague, push with a probe - "which one?", "name it",
+"say it the way you'd say it to a client" - never with a list.
+
+The reason is contamination. A founder shown four plausible markets will pick
+the best-written one instead of the true one, and every downstream row
+inherits the error.
+
+**Hold the synthesis to the end.** During Phases 1 and 3, do not read back a
+tidied version of what they said, do not propose a value proposition, do not
+show a draft statement. Capture and move on. The results get presented once,
+at the pack.
+
+From Phase 2 onward the forced-choice mode applies: where an interactive
+question tool is available, batch up to four *related* forced choices into one
+round to protect the budget. Never batch in plain-text mode.
 
 ## Phase 0 - Setup (minutes 0-2)
 
@@ -25,7 +45,11 @@ Ask in one round:
 2. What do you do, in 2-3 plain sentences?
 3. Stage and team size.
 4. A URL, deck, or doc worth reading (optional).
-5. Solo, or will co-founders run this too? How many?
+5. Are you running this solo, or is the founding team answering together?
+
+There is no compile step. If co-founders want alignment, they either answer
+together in one session or each run their own and compare the finished packs
+themselves. Never ask one founder to paste another founder's answers in.
 
 Then immediately:
 
@@ -37,19 +61,42 @@ Then immediately:
   copy against the table-stakes list in Phase 2. Two minutes max, in parallel
   with research.
 
-## Phase 1 - Target market (minutes 2-4)
+## Phase 1 - Market, clients, and why they chose you (minutes 2-6)
 
-The market you wish to serve. Customers and potential customers.
+Open input throughout. No options offered, no drafts read back.
 
-**Q1. Who exactly are you speaking to?** A buyer and a segment, not
-"companies" and not "fintechs". Push for a role plus a qualifier: the head of
-treasury at a licensed SEA payment company, not "payments businesses".
+**Q1. What market are you in?** The name of the market, in the founder's own
+words. Not the category they want to own - that comes in Phase 2 - just the
+market they operate in today: "cross-border payments for SEA e-commerce",
+"clinical trial recruitment", "developer observability". One line.
 
-**Q2. Who are you *intentionally* ignoring?** The no is a deeper yes to the
+If they answer with a product ("we're an API") or a technology ("we do
+zero-knowledge proofs"), ask again: what market does that sell into?
+
+**Q2. Who are your clients?** Up to three types, and they choose the types.
+They may be different client kinds or different segments of the same kind. Ask
+them to list, for each one:
+
+- who the client is - a role plus a qualifier, not an industry. "Head of
+  treasury at a licensed SEA payment company", not "payments businesses".
+- two or three named real examples, if they have any. Customers, pilots, or
+  the specific companies in the pipeline. Names make the segment real and stop
+  it drifting back into a persona.
+- one line describing them: what they do, what they were doing before, what
+  makes them buy.
+
+Push for specificity, not for volume. One sharply described segment beats
+three vague ones. If they name more than three, make them cut to three.
+
+**Then ask which segment is primary.** The position in Phase 4 gets built on
+one segment. The others get their own value proposition and differentiator in
+Phase 3, but they do not each get a positioning statement.
+
+**Q3. Who are you *intentionally* ignoring?** The no is a deeper yes to the
 person you actually serve. Do not accept "everyone else" - get a named segment
 they could plausibly serve but won't.
 
-**Q3. The pressure probe.** "Which off-profile deal or user are you chasing
+**Q4. The pressure probe.** "Which off-profile deal or user are you chasing
 *right now* under growth pressure that your own answer just ruled out?" Every
 team has one. Naming it is the point; it goes in the pack.
 
@@ -57,15 +104,43 @@ If the founder says there is none, do not accept it as a virtue. Pre-launch
 companies have no pressure because they have no growth. Ask when the pressure
 arrives and name the nearest miss already in the pipeline.
 
-## Phase 2 - Category (minutes 4-7)
+**Q5. Why did your clients choose you?**
 
-The group of peers in which the company belongs.
+Before they answer, give them the homework, and give it to them **now, in the
+session**:
 
-**Research joins here.** Before Q4, show a compact picture: the 3-5 closest
+> Message three clients right now, before you answer this. One line each:
+>
+> *"Quick one - we're writing down our positioning and I'd rather use your
+> words than my guess. Why did you pick us over the alternative? A sentence or
+> two is plenty."*
+>
+> Send it, then come back. You don't have to wait for the replies.
+
+Then take their answer as it stands today. Ask it segment by segment if the
+segments buy for different reasons - up to three answers, one per segment from
+Q2. For each, capture the sentence a client would actually say, not the
+benefit statement the founder would write.
+
+Mark every answer in the answers file as **belief** (the founder's read) or
+**evidence** (something a client actually said, quoted). The distinction is
+load-bearing: it decides how much weight the USP carries in Phase 3, and it is
+the one row most likely to change when the replies land.
+
+Close the question by telling them: when the replies come in, re-run
+`/positioning` and update this answer. Everything downstream of it gets
+regenerated. The pack is a working document, not a monument.
+
+## Phase 2 - Category (minutes 6-9)
+
+The group of peers in which the company belongs. Forced choice resumes here.
+
+**Research joins here.** Before Q6, show a compact picture: the 3-5 closest
 players and the word each one owns, what ALL of them say (table stakes -
 banned from every artifact), what NONE of them say (white space), and which
 single axis the current leader owns. Ask "anything wrong or missing?" once,
-briefly. If research has not returned, continue and fold it in at compile.
+briefly. If research has not returned, continue and fold it in when you write
+the pack.
 
 **The live-copy audit - do not skip.** Take the verbatim headline copy from
 Phase 0 and mark every line that appears on the table-stakes list, and every
@@ -73,7 +148,7 @@ line that restates a competitor's owned axis in weaker words. Show the founder
 their own copy with the marks on it. This is usually the most useful ninety
 seconds of the session, and it makes the rest of the exercise concrete.
 
-**Q4. The maturity test.** "When your ideal buyer goes shopping for this, can
+**Q6. The maturity test.** "When your ideal buyer goes shopping for this, can
 they name the obvious choice?"
 
 - They name a clear leader, probably a number two - mature category.
@@ -83,7 +158,7 @@ they name the obvious choice?"
 Maturity is the number of credible players and the degree of competition - not
 how many people have heard of the space.
 
-**Q5. The path.** Route by Q4 but present all three honestly, cost included:
+**Q7. The path.** Route by Q6 but present all three honestly, cost included:
 
 - **Compete** in the existing category - "we're the better version of the thing
   you already buy." Zero education cost; you fight on the leader's scoreboard.
@@ -116,14 +191,14 @@ For the create path, record the narrative arc for the pack: the world changed �
 there's a new problem → no existing category suffices → our aha → the solution
 → we're the first but not the last → this is the next big thing.
 
-**Q6. The compass.** Name the axis the leader owns, and the axis this company
+**Q8. The compass.** Name the axis the leader owns, and the axis this company
 introduces. Then place the named players and this company on both. Two axes,
 real competitors, plotted - not adjectives. The useful output is the empty
 quadrant.
 
 Two consistency checks, both cheap and both commonly needed:
 
-- **Same axis as the leader?** Then the category answer is wrong. Go back to Q5.
+- **Same axis as the leader?** Then the category answer is wrong. Go back to Q7.
 - **Compete, but a new axis?** Introducing a new axis of competition *is* the
   framework's definition of reframing. A founder who picks compete and then
   describes a new standard has answered reframe without noticing. Say so
@@ -133,36 +208,52 @@ Two consistency checks, both cheap and both commonly needed:
   whether naming a smaller competitor helps or hurts, and it will resurface
   every time someone writes copy.
 
-## Phase 3 - USP (minutes 7-10)
+## Phase 3 - USP (minutes 9-11.5)
 
 The competitive advantage the position will be rooted in. Nothing here is a
-slogan yet.
+slogan yet, and **the raw material is Q5, not your imagination.** Start by
+reading their Q5 answers back to them, verbatim, as the input to this phase.
+Open input again: no candidate differentiators offered.
 
-**Q7. Why does it matter - the So-what drill.** Take their claimed benefit and
-ask "so what?" up to three times, until they hit a wall they cannot go past.
-The wall is the **value proposition**: the key benefit promised to the most
-important customers. Record the chain, not just the wall.
+**Run this per segment - up to three, one per client type from Q2.** The USP
+is allowed to be different for each, and usually is. A treasurer buys the
+thing a developer does not. Do the primary segment first and in full; the
+other segments get the short version.
 
-**Q8. Why you, and not the alternative?** The differentiated edge that is
-*relevant*. A differentiator nobody cares about is not a differentiator. Test
-it twice:
+**Q9. Why does it matter - the So-what drill.** Take the client's stated
+reason from Q5 and ask "so what?" up to three times, until they hit a wall
+they cannot go past. The wall is the **value proposition** for that segment:
+the key benefit promised to those customers. Record the chain, not just the
+wall. Full chain for the primary segment; one round for the others.
+
+**Q10. Why you, and not the alternative?** Per segment. The differentiated
+edge that is *relevant* to that segment. A differentiator nobody cares about
+is not a differentiator. Test each one twice:
 
 - Is it in the white space, or is it table stakes the founder believes is
   special? Check it against the research.
 - Is it structural or copyable? An edge a competitor can ship next quarter is a
   feature, not a USP.
 
-**Q9. Why now?** What changed in the world that makes this urgent. This is the
-irreversible moment: the one-way door the industry just walked through. It
-anchors the worldview, and for a category creator it is where the story starts.
+Then one cross-segment check: **if all three segments produced the same
+differentiator, either the segments are really one segment, or the answer is
+generic.** Say which you think it is. If the segments produced three unrelated
+differentiators with no common root, the company has three products and the
+position will only ever cover one - flag it as an open decision.
+
+**Q11. Why now?** Company-level, asked once, not per segment. What changed in
+the world that makes this urgent. This is the irreversible moment: the one-way
+door the industry just walked through. It anchors the worldview, and for a
+category creator it is where the story starts.
 
 Push back on a "why now" that is really a "why ever". If the same sentence was
 true three years ago, it is not an irreversible moment.
 
-## Phase 4 - Position (minutes 10-12)
+## Phase 4 - Position (minutes 11.5-13.5)
 
-This phase produces **three separate lines**, and conflating them is the most
-common failure in the whole exercise. Name them explicitly to the founder:
+Built on the **primary** segment's USP. This phase produces **three separate
+lines**, and conflating them is the most common failure in the whole exercise.
+Name them explicitly to the founder:
 
 1. **The positioning statement** - internal, never published, all four slots
    filled. It articulates the differentiated role in the industry and the
@@ -178,7 +269,7 @@ it.
 
 All three derive from Phase 3. None is invented here.
 
-**Q10. The positioning statement.** Template depends on path:
+**Q12. The positioning statement.** Template depends on path:
 
 - Compete / Reframe: **"We are the ONLY [category] that [delivers X], unlike
   [competitor], which only [delivers Y]."**
@@ -186,12 +277,13 @@ All three derive from Phase 3. None is invented here.
   a shelf life: when others join and someone starts redefining "best", drop
   it. Note this in the pack.
 
-X comes from Q7 and Q8. If X is not traceable to the value proposition or the
-USP, the positioning statement is decoration - reject it and go back.
+X comes from Q9 and Q10, on the primary segment. If X is not traceable to that
+segment's value proposition or differentiator, the positioning statement is
+decoration - reject it and go back.
 
 The four slots are the mechanism. Do not let the founder shorten this one by
 dropping the competitor or the constriction: a differentiated role only means
-something against something. Brevity belongs in Q11, not here. There is no
+something against something. Brevity belongs in Q13, not here. There is no
 hard word limit, but if it runs past about 30 words the category slot is
 usually doing too much work.
 
@@ -212,7 +304,7 @@ The founder writes it - gut. Then two checks:
   value proposition to the one thing they are limited to. Fair, specific,
   reductive.
 
-**Q11. The positioning one-liner.** Distil the positioning statement into something a
+**Q13. The positioning one-liner.** Distil the positioning statement into something a
 stranger understands in one read, and that could sit at the top of the
 website. Keep the category and the benefit. Drop the competitor and the
 constriction - you do not name enemies on your own homepage.
@@ -222,7 +314,7 @@ candidates built from the positioning statement, and check each one still says w
 category the company is in - a one-liner that could describe four other
 companies has distilled away the position along with the words.
 
-**Q12. The zinger - the tagline.** Not a description of the product. The line
+**Q14. The zinger - the tagline.** Not a description of the product. The line
 that carries the feeling: "Think Different", "Keep Thinking", "Do the
 Impossible". This is the mind virus - the thing the market repeats when you
 are not in the room. Stickiness is the whole property: unforgettableness, not
@@ -243,18 +335,22 @@ space; let them pick or write their own. A company can carry more than one
 zinger doing different jobs - the architecture caps key messages at three to
 five, not sound bites at one.
 
-## Phase 5 - Brand (minutes 12-13.5)
+## Phase 5 - Brand (minutes 13.5-14.5)
 
-**Q13. Archetype.** Run the picker in `references/archetypes.md`. Propose one
+**Q15. Archetype.** Run the picker in `references/archetypes.md`. Propose one
 placement with reasoning drawn from the answers so far, then let the founder
 override. Output: the archetype, its driver, and three more rows.
+
+Give them the reference link so they can read the twelve up properly on their
+own time: <https://thebrandarchetypes.com/archetypes/>. Do not make them read
+it during the session - ninety seconds is the budget.
 
 **Then derive the rest of the BRAND block and confirm it in one pass.** Do not
 ask these one at a time - draft them from what you already have and show all
 of them together for a single yes/fix:
 
 - **Mission** - what the company does every day to achieve its vision. Draft
-  from Q9 and the value proposition.
+  from Q11 and the value proposition.
 - **Personality** - three adjectives, from the archetype.
 - **Voice** - one line, from the archetype and its shadow.
 - **Triggers** - the archetype's driver plus the one or two secondary
@@ -263,33 +359,20 @@ of them together for a single yes/fix:
   Draft from the category narrative and the irreversible moment. This is the
   emotional counterpart to the elevator story, which stays dry and factual.
 
-## Phase 6 - Proof (minutes 13.5-15)
+## Phase 6 - Proof (minutes 14.5-15)
 
 The market's default is disbelief, so competition has shifted from making
 claims to surviving verification. The sequence is: irreversible moment →
-founder point of view → minimum viable proof → the 90-day window → compound
-the motion. Two ways to fail: **death on arrival** (launching with no proof at
-all) and **lull into irrelevance** (one launch, then silence). The brand with
-the most motion feels inevitable, and inevitability follows a power law.
+founder point of view → minimum viable proof.
 
 The founder's point of view is a real step, not a flourish. In a market full of
 identical claims, a distinct public voice from the founder is often the only
 differentiator that cannot be copied. Capture it as one sentence: the
 irreversible question this founder is publicly answering.
 
-**Q14. Minimum viable proof.** What is the smallest real thing that makes the
+**Q16. Minimum viable proof.** What is the smallest real thing that makes the
 position credible on day one? A launch needs only a sliver - one named
 customer, one number, one shipped artifact. Name it and date it.
-
-**Q15. The 90-day window.** Three proofs, each with: what ships, what it
-proves, target date, announcement type (customer, product, fundraise, data,
-partner). Sequence them so each is louder than the last.
-
-Check announceability. A proof the company cannot talk about publicly is a
-milestone, not a proof. If the loudest items are confidential - a regulatory
-filing, a term sheet, a stealth customer - split the table into a private
-track and a public track and say so. A 90-day window with nothing sayable in
-it produces a lull into irrelevance by default.
 
 **The skeptic pass - do not skip.** Play the buyer who fact-checks. For each
 factual claim in the positioning statement, the one-liner, the key messages and the
@@ -298,7 +381,8 @@ against what is publicly visible: their site, the research findings. Two
 verdicts:
 
 - **Survives** - publicly verifiable today.
-- **Bet** - rewrite as "By [date], ..." and add it to the 90-day plan.
+- **Bet** - rewrite as "By [date], ..." and log it in the verification table
+  with that date.
 
 Two failure modes to name explicitly when you hit them:
 
@@ -306,24 +390,32 @@ Two failure modes to name explicitly when you hit them:
   you just named) survives the check but carries no evidentiary weight. Say so.
 - A claim whose mechanism does not exist (a promise about future behaviour with
   no contract, policy or structure behind it) is a bet, and the proof is
-  building the mechanism. Put the mechanism in the 90-day table.
+  building the mechanism. Say what the mechanism is in the verification log.
 
 Never delete a claim silently; show the founder every rewrite.
 
 ## Output
 
-Write `positioning/answers-<founder-name>.md` from
-`assets/answers-template.md` - always, even solo.
+Every session produces both files. There is no waiting, no partial pack, and
+no compile step - solo founder or full team, the session ends with the
+deliverable.
 
-Then:
+1. Write `positioning/answers-<name>.md` from `assets/answers-template.md`,
+   where `<name>` is the founder who answered, or the team name if they
+   answered together. **Never overwrite an existing answers file** - if the
+   name is taken, ask whose session this is.
 
-- **Solo founder:** generate `positioning/positioning.md` from
-  `assets/pack-template.md` now, then the PDF per `references/pdf.md`. Save
-  research, if any, to `positioning/research.md` with source links and a
-  retrieval date.
-- **Team:** say: "Your answers are saved. When each co-founder has run
-  `/positioning`, any of you runs it once more and it will compile." Do not
-  show a partial pack.
+2. Generate `positioning/positioning.md` from `assets/pack-template.md`, then
+   the HTML and PDF per `references/pdf.md`. Save research, if any, to
+   `positioning/research.md` with source links and a retrieval date.
 
-Close by telling the founder their verbatim positioning statement is preserved and will be
-shown next to the final version at compile.
+   If `positioning/positioning.md` already exists from a **different**
+   respondent, do not overwrite it. Write `positioning/positioning-<name>.md`
+   (and the matching `.html` / `.pdf`) instead, and tell them both packs are
+   on disk so they can read them side by side. If it is the **same** respondent
+   re-running - because client replies came back, for instance - regenerate in
+   place.
+
+Close by telling the founder two things: their verbatim positioning statement
+is preserved in the answers file next to the final version, and the Q5 answers
+are the first thing to update once their clients reply.

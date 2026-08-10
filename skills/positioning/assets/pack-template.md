@@ -1,6 +1,6 @@
 # {Company} - Positioning exercise
 
-*Compiled {date}.*
+*Written {date} with {founder name or team}.*
 
 ## Positioning Statement, One-liner & Zinger
 
@@ -36,6 +36,12 @@ If it needs a second clause, it is not distilled yet.*
 Different", "Keep Thinking", "Do the Impossible". It should rhyme with the
 archetype, survive being said out loud, and still make sense in five years.*
 
+## Words we do not use
+
+**Banned from every artifact** - table stakes shared with the competitive set:
+{list from research}. Plus the standing list: innovative, cutting-edge,
+world-class, unique, seamless, revolutionary.
+
 ## Message architecture
 
 The full architecture. The top block is the position; the bottom block is how
@@ -46,11 +52,12 @@ another.
 
 | | |
 |---|---|
-| **Target market** | {The market you serve. A buyer and a segment - a role plus a qualifier, not an industry.} |
+| **Target market** | {The market you are in, named plainly. Not the category you want to own - that is the next row.} |
+| **Target clients** | {Up to three segments, primary first. Each a role plus a qualifier, not an industry. Full detail in the Clients section below.} |
 | **Category** | {The group of peers you belong to} - {Compete in category / Redefine category / Create new category} |
-| **Position** | {Your differentiated role in the industry and your ultimate customer relevance, in one sentence. Rooted in the competitive advantage below. This is the positioning statement.} |
+| **Position** | {Your differentiated role in the industry and your ultimate customer relevance, in one sentence. Rooted in the primary segment's competitive advantage below. This is the positioning statement.} |
 | **Positioning one-liner** | {The distilled, external version. Website headline. Category plus benefit, no competitor.} |
-| **Value proposition** | {The key benefit you promise your most important customers - the wall the So-what drill hit} |
+| **Value proposition** | {The key benefit you promise the primary segment - the wall the So-what drill hit. Per-segment variants in the Clients section.} |
 | **Key messages** | 1. {} <br> 2. {} <br> 3. {} <br> *(Three to five. No more. Each must be understood within a stated timeframe.)* |
 | **Elevator story** | {The corporate story in brief - just the facts. Dry, matter-of-fact, 60 words max. No adjectives you cannot verify.} |
 
@@ -59,16 +66,38 @@ another.
 | | |
 |---|---|
 | **Mission** | {What the company does every day to achieve its vision} |
-| **Archetype** | {One of twelve} - {the promise, one line} |
+| **Archetype** | {One of twelve} - {the promise, one line}. [Read up on the twelve](https://thebrandarchetypes.com/archetypes/) |
 | **Personality** | {Three adjectives. Traits, not aspirations.} |
 | **Voice** | {Launch copy should sound {traits}, never {shadow}.} |
 | **Triggers** | {The archetype's driver from the wheel, plus the one or two secondary emotional levers this buyer actually responds to} |
 | **Zingers** | {The tagline. A repeatable, memorable sound bite that ignites the narrative in people's minds - "Think Different", "Keep Thinking", "Do the Impossible". Carries the feeling, not the feature set.} |
 | **Narrative** | {The emotionally charged story that convinces and converts prospects. The counterpart to the elevator story: same facts, told to move someone.} |
 
-**Banned from every artifact** - table stakes shared with the competitive set:
-{list from research}. Plus the standing list: innovative, cutting-edge,
-world-class, unique, seamless, revolutionary.
+## Clients and why they buy
+
+Up to three segments. The value proposition and the differentiator are allowed
+to be different for each, and usually are. The position is built on the
+primary segment only.
+
+| | Segment 1 {primary} | Segment 2 | Segment 3 |
+|---|---|---|---|
+| **Who** | {role plus qualifier} | {} | {} |
+| **Named examples** | {real clients or pipeline} | {} | {} |
+| **In one line** | {what they do, what they did before, what makes them buy} | {} | {} |
+| **Why they chose us** | "{the sentence a client would say}" | "{}" | "{}" |
+| **Belief or evidence** | {belief / evidence} | {} | {} |
+| **Value proposition** | {the wall the So-what drill hit} | {} | {} |
+| **Differentiator** | {relevant and structural} | {} | {} |
+
+{Client outreach: sent {date} / not yet sent. Anything still marked **belief**
+is the founder's read, not the client's words. Update those rows first when
+the replies land, then regenerate this pack - the USP, the position and the
+key messages all sit downstream of them.}
+
+{If all three segments produced the same differentiator: say whether that means
+they are really one segment or the answer is generic. If they produced three
+unrelated ones: say that the company has three products and this position
+covers one, and put it in Open decisions.}
 
 ## Current copy audit
 
@@ -98,7 +127,8 @@ only if there was no existing copy to audit.}
 
 ## Community
 
-- **Speaking to:** {}
+- **Market:** {}
+- **Serving:** {the segments, primary first}
 - **Ignoring:** {}
 - **The deal we're walking past:** {the pressure-probe answer}
 
@@ -113,20 +143,8 @@ only if there was no existing copy to audit.}
 **Minimum viable proof:** {the smallest real thing that makes the position
 credible on day one} - {date}
 
-### 90-day window
-
-{If the loudest milestones are confidential, split into a private table and a
-public table and keep both. A window with nothing sayable in it is a lull into
-irrelevance by default.}
-
-| # | Proof | Proves | Type | Date | Status |
-|---|---|---|---|---|---|
-| 1 | | | | | planned |
-| 2 | | | | | planned |
-| 3 | | | | | planned |
-
-Sequenced as rolling thunder - each announcement louder than the last. Claims
-that did not survive verification live here as bets.
+{One named customer, one number, one shipped artifact. The market's default is
+disbelief, and a launch with nothing behind it is dead on arrival.}
 
 ## Verification log
 
@@ -135,23 +153,28 @@ that did not survive verification live here as bets.
 
 {Mark any claim that is **true by construction** - such as being the only
 member of a category you just named. It survives the check but carries no
-evidentiary weight, and a buyer will see that.}
+evidentiary weight, and a buyer will see that. Claims marked **bet** carry the
+date they are promised for, and the mechanism that has to exist by then.}
 
-## Drafts vs final
+## Draft vs final
 
-{If founders wrote statements: show each verbatim draft next to the final,
-plus 1-2 sentences on what changed and why. Do not soften whose framing lost.}
+{The respondent's verbatim positioning statement next to the final version,
+plus 1-2 sentences on what changed and why.}
 
-> **{Founder}:** "{verbatim draft}"
+> **{Name}, verbatim:** "{verbatim draft}"
 > **Final:** "{final positioning statement}"
 > **What changed:** {one or two sentences}
 
-{If no founder wrote a draft - a relayed or advisor-run session - say so
-plainly and compare against the company's existing live copy instead.}
+{If no draft was written - a relayed or advisor-run session - say so plainly
+and compare against the company's existing live copy instead.}
 
 ## Open decisions and gaps
 
-{Anything the session could not settle: contradictions deferred, questions
-nobody answered well, mechanisms that do not exist yet, claims that need
-sourcing. Each with an owner and a date. Do not paper over these - a gap named
-is work; a gap hidden is a surprise.}
+{Anything the session could not settle: questions nobody answered well,
+mechanisms that do not exist yet, claims that need sourcing, segments that look
+like separate products. Each with an owner and a date. Do not paper over these
+- a gap named is work; a gap hidden is a surprise.}
+
+{If co-founders ran separate sessions, their packs sit side by side in this
+folder. Read them against each other and settle the differences between
+yourselves - this document will not do it for you.}

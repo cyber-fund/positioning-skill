@@ -1,6 +1,6 @@
 {
   "name": "positioning-plugins",
-  "description": "Positioning and strategy skills for startups: a 15-minute forced-choice positioning session with co-founder compile and a 90-day proof plan.",
+  "description": "Positioning and strategy skills for startups: a 15-minute positioning session that starts from your market and your real clients and ends with the full message architecture.",
   "owner": {
     "name": "cyber.fund",
     "url": "https://github.com/cyber-fund"
@@ -9,8 +9,8 @@
     {
       "name": "positioning",
       "source": "./",
-      "description": "A 15-minute forced-choice positioning session for startups. Works in order: target market, category, USP, then the position that derives from it. Produces the full message architecture (positioning and brand), a brand archetype off the twelve-archetype wheel, and a 90-day window of proof. Co-founders run it solo; the skill compiles their answers and forces the tiebreaks.",
-      "version": "3.1.0",
+      "description": "A 15-minute positioning session for startups. Works in order: market, client segments, why those clients chose you, category, the USP per segment, then the position that derives from it. Produces the full message architecture (positioning and brand) and a brand archetype off the twelve-archetype wheel. One session, one finished pack - solo founder or whole team in one room, no merge step.",
+      "version": "4.0.0",
       "author": {
         "name": "Stepan Gershuni"
       }

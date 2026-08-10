@@ -5,8 +5,14 @@ read: the founder sends it to a new hire, a designer, an agency, a partner. It
 leads with the three lines and the message architecture table, styled the way
 the framework presents it.
 
+Five pages, in this order: the three lines plus the banned words, the message
+architecture, the clients table, where we stand (category, compass, community,
+worldview, proof), and the internal page.
+
 Produce it whenever you produce `positioning/positioning.md`. Two files, same
-run.
+run. If the markdown carries a respondent suffix - `positioning-<name>.md`,
+written because someone else's pack is already in the folder - the HTML and PDF
+carry the same suffix.
 
 ## Step 1 - fill the HTML
 
@@ -18,18 +24,22 @@ Tokens, and what goes in them:
 
 | Token | Content |
 |---|---|
-| `{{COMPANY}}` `{{DATE}}` | Company name; compile date |
+| `{{COMPANY}}` `{{DATE}}` | Company name; the date the session ran |
+| `{{RESPONDENT}}` | Who answered - founder name and role, or the team name if they answered together |
 | `{{DRAFT_BADGE}}` | `<span class="pill red">Draft - not confirmed by founders</span>` when relevant, otherwise `<span class="pill green">Final</span>` |
 | `{{POSITIONING_STATEMENT}}` `{{ONE_LINER}}` `{{ZINGER}}` | The three lines, plain text |
 | `{{STATEMENT_NOTE}}` `{{ONE_LINER_NOTE}}` `{{ZINGER_NOTE}}` | One line each on what the line does or does not carry. Empty string if nothing to say |
-| `{{TARGET_MARKET}}` … `{{NARRATIVE}}` | One per architecture row. `{{ONE_LINER}}` appears twice, in the three lines and in the table |
+| Architecture rows | One token per row, `{{TARGET_MARKET}}` through `{{NARRATIVE}}`. `{{ONE_LINER}}` appears twice, in the three lines and in the table |
+| `{{TARGET_MARKET}}` | The market as the founder named it. Not the category |
+| `{{TARGET_CLIENTS}}` | The segments, primary first, one line each. `<ol class="clean">` when there is more than one. Append `<span class="pill blue">primary</span>` to the one the position is built on |
 | `{{CATEGORY}}` | The category, then the path as a pill. The pill text is one of exactly three, verbatim: `Compete in category`, `Redefine category`, `Create new category`. Do not shorten them to compete/reframe/create in output - that shorthand is for the session script, not for the reader |
 | `{{KEY_MESSAGES}}` | `<ol><li>…</li></ol>`, three to five. Append `<span class="pill yellow">bet</span>` to any message that did not survive the skeptic pass |
-| `{{BANNED_WORDS}}` | Comma-separated table-stakes list from research |
+| `{{BANNED_WORDS}}` | Comma-separated table-stakes list from research. Sits on page one, under the three lines. The standing list is already in the template - do not repeat it |
+| `{{CLIENTS_TABLE}}` | One `<table class="grid">`, one column per segment, primary first. Rows: Who, Named examples, In one line, Why they chose us, Belief or evidence, Value proposition, Differentiator. The belief/evidence row is pills: `<span class="pill green">evidence</span>` for a client's own words, `<span class="pill yellow">belief</span>` for the founder's read |
+| `{{CLIENTS_NOTE}}` | A `<div class="banned">` note: whether the client outreach went out and when, that anything still marked belief is the founder's read, and the cross-segment verdict if all three differentiators matched or none did |
 | `{{CATEGORY_BLOCK}}` `{{COMPASS_BLOCK}}` `{{COMMUNITY_BLOCK}}` `{{WORLDVIEW_BLOCK}}` | HTML fragments. Use `<ul class="clean">` with `<span class="k-inline">Label:</span>` leading each item |
 | `{{MVP}}` | Minimum viable proof plus its date |
-| `{{PROOF_TABLES}}` | One or two `<table class="grid">`. Two when the plan is split public/private |
-| `{{VERIFICATION_TABLE}}` | `<table class="grid">`. Verdicts are pills, not plain cells: `<span class="pill green">Survives</span>`, `<span class="pill yellow">Bet</span>`, `<span class="pill red">Fails</span>`, `<span class="pill gray">Not falsifiable</span>` |
+| `{{VERIFICATION_TABLE}}` | `<table class="grid">`. Verdicts are pills, not plain cells: `<span class="pill green">Survives</span>`, `<span class="pill yellow">Bet</span>`, `<span class="pill red">Fails</span>`, `<span class="pill gray">Not falsifiable</span>`. A `Bet` carries the promised date and the mechanism that has to exist by then |
 | `{{OPEN_DECISIONS}}` | `<ol class="clean">` with an owner and a date per item |
 
 Rules while filling it:
@@ -76,8 +86,12 @@ it and print to PDF from the browser, and say so in the summary.
 
 - The file exists and is over ~20KB. A tiny PDF means a blank render.
 - No `{{` survives in the HTML.
-- The architecture table did not split across a page break mid-block. If it
-  did, shorten the elevator story or the narrative rather than editing the CSS.
+- Five pages, not six. A sixth page means something overflowed - almost always
+  the architecture, and almost always because the elevator story or the
+  narrative ran long. Shorten the prose rather than editing the CSS.
+- The architecture table did not split across a page break mid-block.
+- The clients table fits its page. Three verbose segments will push it over;
+  tighten the "in one line" cells first.
 
 ## What not to do
 

@@ -41,9 +41,11 @@
   h3{ font-size:10.5pt; font-weight:600; margin:6mm 0 2mm; }
   p{ margin:0 0 2.5mm; }
   .lede{ color:var(--ink-soft); font-size:9.5pt; margin:0 0 6mm; }
-  .hint{ color:var(--ink-faint); font-size:8.6pt; line-height:1.5; margin:1.5mm 0 0; }
+  .hint{ color:var(--ink-faint); font-size:8.6pt; line-height:1.45; margin:1mm 0 0; }
+  .prop .hint{ margin:.4mm 0 0; }
   .page{ page-break-before:always; }
   hr.rule{ border:0; border-top:1px solid var(--rule); margin:6mm 0; }
+  a{ color:inherit; text-decoration:none; border-bottom:1px solid var(--rule); }
 
   /* ---------- tag pills ---------- */
   .pill{ display:inline-block; border-radius:3px; padding:.6mm 2mm;
@@ -67,12 +69,12 @@
   .callout .say.sm{ font-size:11.5pt; }
 
   /* ---------- architecture cards ---------- */
-  .card{ border:1px solid var(--rule); border-radius:4px; padding:1mm 5mm 3mm;
-         margin:0 0 4mm; break-inside:avoid; page-break-inside:avoid; }
+  .card{ border:1px solid var(--rule); border-radius:4px; padding:1mm 5mm 2mm;
+         margin:0 0 3mm; break-inside:avoid; page-break-inside:avoid; }
   .card.tint{ background:var(--card); }
-  .card-head{ padding:3mm 0 2mm; }
+  .card-head{ padding:2.5mm 0 1.5mm; }
   .prop{ display:grid; grid-template-columns:38mm 1fr; gap:4mm;
-         padding:2.6mm 0; border-top:1px solid var(--rule);
+         padding:2.1mm 0; border-top:1px solid var(--rule);
          break-inside:avoid; page-break-inside:avoid; }
   .prop .k{ color:var(--ink-soft); font-size:9pt; font-weight:500; padding-top:.2mm; }
   .prop .v{ font-size:9.8pt; }
@@ -113,7 +115,8 @@
 <p class="lede">Positioning exercise</p>
 
 <div class="props">
-  <div class="row"><div class="k">Compiled</div><div>{{DATE}}</div></div>
+  <div class="row"><div class="k">Written</div><div>{{DATE}}</div></div>
+  <div class="row"><div class="k">Answered by</div><div>{{RESPONDENT}}</div></div>
   <div class="row"><div class="k">Status</div><div>{{DRAFT_BADGE}}</div></div>
 </div>
 
@@ -140,6 +143,9 @@
   <p class="hint">{{ZINGER_NOTE}}</p>
 </div>
 
+<h2>Words we do not use</h2>
+<div class="banned"><b>Banned from every artifact.</b> Table stakes across the competitive set: {{BANNED_WORDS}}. Plus the standing list: innovative, cutting-edge, world-class, unique, seamless, revolutionary.</div>
+
 <!-- ============ 2. MESSAGE ARCHITECTURE ============ -->
 <div class="page">
 <h1 class="page-title">Message architecture</h1>
@@ -147,6 +153,7 @@
 <div class="card tint">
   <div class="card-head"><span class="pill blue">Positioning</span></div>
   <div class="prop"><div class="k">Target market</div><div class="v">{{TARGET_MARKET}}</div></div>
+  <div class="prop"><div class="k">Target clients</div><div class="v">{{TARGET_CLIENTS}}</div></div>
   <div class="prop"><div class="k">Category</div><div class="v">{{CATEGORY}}</div></div>
   <div class="prop"><div class="k">Position</div><div class="v">{{POSITION}}</div></div>
   <div class="prop"><div class="k">Positioning one-liner</div><div class="v">{{ONE_LINER}}</div></div>
@@ -158,18 +165,26 @@
 <div class="card">
   <div class="card-head"><span class="pill yellow">Brand</span></div>
   <div class="prop"><div class="k">Mission</div><div class="v">{{MISSION}}</div></div>
-  <div class="prop"><div class="k">Archetype</div><div class="v">{{ARCHETYPE}}</div></div>
+  <div class="prop"><div class="k">Archetype</div><div class="v">{{ARCHETYPE}}<p class="hint">Read up on the twelve: <a href="https://thebrandarchetypes.com/archetypes/">thebrandarchetypes.com/archetypes</a></p></div></div>
   <div class="prop"><div class="k">Personality</div><div class="v">{{PERSONALITY}}</div></div>
   <div class="prop"><div class="k">Voice</div><div class="v">{{VOICE}}</div></div>
   <div class="prop"><div class="k">Triggers</div><div class="v">{{TRIGGERS}}</div></div>
   <div class="prop"><div class="k">Zingers</div><div class="v">{{ZINGERS}}</div></div>
   <div class="prop"><div class="k">Narrative</div><div class="v">{{NARRATIVE}}</div></div>
 </div>
-
-<div class="banned"><b>Banned from every artifact.</b> Table stakes across the competitive set: {{BANNED_WORDS}}</div>
 </div>
 
-<!-- ============ 3. CATEGORY, COMPASS, COMMUNITY, WORLDVIEW ============ -->
+<!-- ============ 3. CLIENTS ============ -->
+<div class="page">
+<h1 class="page-title">Clients and why they buy</h1>
+<p class="lede">Up to three segments. The value proposition and the differentiator are allowed to differ by segment, and usually do. The position is built on the primary segment only.</p>
+
+{{CLIENTS_TABLE}}
+
+{{CLIENTS_NOTE}}
+</div>
+
+<!-- ============ 4. CATEGORY, COMPASS, COMMUNITY, WORLDVIEW, PROOF ============ -->
 <div class="page">
 <h1 class="page-title">Where we stand</h1>
 <p class="lede">The decisions the position rests on, and what each one costs.</p>
@@ -185,19 +200,13 @@
 
 <h2>Worldview</h2>
 {{WORLDVIEW_BLOCK}}
-</div>
 
-<!-- ============ 4. PROOF ============ -->
-<div class="page">
-<h1 class="page-title">Window of proof</h1>
-<p class="lede">The market's default is disbelief. Sequenced as rolling thunder, each announcement louder than the last. Two ways to fail: death on arrival, and lull into irrelevance.</p>
-
+<h2>Proof</h2>
 <div class="callout">
   <div class="label"><span class="pill green">Minimum viable proof</span></div>
   <p class="say sm">{{MVP}}</p>
+  <p class="hint">The market's default is disbelief. One named customer, one number, one shipped artifact - a launch with nothing behind it is dead on arrival.</p>
 </div>
-
-{{PROOF_TABLES}}
 </div>
 
 <!-- ============ 5. INTERNAL ============ -->

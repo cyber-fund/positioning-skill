@@ -1,16 +1,16 @@
 # Competitive research
 
 Launched in the background during session setup. Hard timebox: about 4
-minutes, best-effort. It is consumed at the **category** phase (minute 4), not
-at the positioning statement - the path choice depends on it. A late result is folded in at
-compile; never make the founder wait for it.
+minutes, best-effort. It is consumed at the **category** phase (minute 6), not
+at the positioning statement - the path choice depends on it. A late result is
+folded in when the pack is written; never make the founder wait for it.
 
 ## How to run it
 
 - **Subagent tool available** (Claude Code / Cowork agents, Codex subagents):
   launch both briefs below as parallel background agents.
 - **No subagents, but web search available:** run the queries yourself during
-  the target-market phase - cap at 5-6 searches total.
+  the market-and-clients phase - cap at 5-6 searches total.
 - **No web access:** skip. Write "research: not run (no web access)" in the
   pack. Do not invent competitors.
 
