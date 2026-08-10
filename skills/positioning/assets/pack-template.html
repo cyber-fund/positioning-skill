@@ -143,9 +143,6 @@
   <p class="hint">{{ZINGER_NOTE}}</p>
 </div>
 
-<h2>Words we do not use</h2>
-<div class="banned"><b>Banned from every artifact.</b> Table stakes across the competitive set: {{BANNED_WORDS}}. Plus the standing list: innovative, cutting-edge, world-class, unique, seamless, revolutionary.</div>
-
 <!-- ============ 2. MESSAGE ARCHITECTURE ============ -->
 <div class="page">
 <h1 class="page-title">Message architecture</h1>
@@ -153,8 +150,8 @@
 <div class="card tint">
   <div class="card-head"><span class="pill blue">Positioning</span></div>
   <div class="prop"><div class="k">Target market</div><div class="v">{{TARGET_MARKET}}</div></div>
-  <div class="prop"><div class="k">Target clients</div><div class="v">{{TARGET_CLIENTS}}</div></div>
   <div class="prop"><div class="k">Category</div><div class="v">{{CATEGORY}}</div></div>
+  <div class="prop"><div class="k">Target clients</div><div class="v">{{TARGET_CLIENTS}}</div></div>
   <div class="prop"><div class="k">Position</div><div class="v">{{POSITION}}</div></div>
   <div class="prop"><div class="k">Positioning one-liner</div><div class="v">{{ONE_LINER}}</div></div>
   <div class="prop"><div class="k">Value proposition</div><div class="v">{{VALUE_PROP}}</div></div>
@@ -165,7 +162,7 @@
 <div class="card">
   <div class="card-head"><span class="pill yellow">Brand</span></div>
   <div class="prop"><div class="k">Mission</div><div class="v">{{MISSION}}</div></div>
-  <div class="prop"><div class="k">Archetype</div><div class="v">{{ARCHETYPE}}<p class="hint">Read up on the twelve: <a href="https://thebrandarchetypes.com/archetypes/">thebrandarchetypes.com/archetypes</a></p></div></div>
+  <div class="prop"><div class="k">Archetype</div><div class="v">{{ARCHETYPE}}<p class="hint">Worth five minutes: all twelve, with examples, at <a href="https://thebrandarchetypes.com/archetypes/">thebrandarchetypes.com/archetypes</a></p></div></div>
   <div class="prop"><div class="k">Personality</div><div class="v">{{PERSONALITY}}</div></div>
   <div class="prop"><div class="k">Voice</div><div class="v">{{VOICE}}</div></div>
   <div class="prop"><div class="k">Triggers</div><div class="v">{{TRIGGERS}}</div></div>
@@ -174,17 +171,7 @@
 </div>
 </div>
 
-<!-- ============ 3. CLIENTS ============ -->
-<div class="page">
-<h1 class="page-title">Clients and why they buy</h1>
-<p class="lede">Up to three segments. The value proposition and the differentiator are allowed to differ by segment, and usually do. The position is built on the primary segment only.</p>
-
-{{CLIENTS_TABLE}}
-
-{{CLIENTS_NOTE}}
-</div>
-
-<!-- ============ 4. CATEGORY, COMPASS, COMMUNITY, WORLDVIEW, PROOF ============ -->
+<!-- ============ 3. CATEGORY, COMPASS, BANNED, WORLDVIEW, PROOF ============ -->
 <div class="page">
 <h1 class="page-title">Where we stand</h1>
 <p class="lede">The decisions the position rests on, and what each one costs.</p>
@@ -195,8 +182,8 @@
 <h2>Compass</h2>
 {{COMPASS_BLOCK}}
 
-<h2>Community</h2>
-{{COMMUNITY_BLOCK}}
+<h2>Words we do not use</h2>
+<div class="banned"><b>Banned from every artifact.</b> Table stakes across the competitive set: {{BANNED_WORDS}}. Plus the standing list: innovative, cutting-edge, world-class, unique, seamless, revolutionary.</div>
 
 <h2>Worldview</h2>
 {{WORLDVIEW_BLOCK}}
@@ -207,6 +194,23 @@
   <p class="say sm">{{MVP}}</p>
   <p class="hint">The market's default is disbelief. One named customer, one number, one shipped artifact - a launch with nothing behind it is dead on arrival.</p>
 </div>
+</div>
+
+<!-- ============ 4. CLIENTS ============ -->
+<div class="page">
+<h1 class="page-title">Clients and why they buy</h1>
+<p class="lede">Up to three segments. The value proposition and the differentiator are allowed to differ by segment, and usually do. The position is built on the primary segment only.</p>
+
+<h2 style="margin-top:0;">The top three reasons clients chose us</h2>
+{{TOP_REASONS}}
+
+{{CLIENTS_NOTE}}
+
+<h2>The segments</h2>
+{{CLIENTS_TABLE}}
+
+<h2>Who we do not serve</h2>
+{{COMMUNITY_BLOCK}}
 </div>
 
 <!-- ============ 5. INTERNAL ============ -->

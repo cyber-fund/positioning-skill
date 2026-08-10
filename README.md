@@ -26,30 +26,32 @@ because you'd pick the best-written option instead of the true one. It asks,
 it shuts up, it writes down your words. Everything it derives comes at the end.
 
 **Market.** What market are you in? Not the category you'd like to own - the
-one you sell into today, named the way you'd name it.
-
-**Clients.** Who are your clients? Up to three types, and you choose the types.
-For each: the role, two or three real names, and a line on what makes them buy.
-Then you mark one primary - that's the one the position gets built on. Plus:
-who are you *deliberately* not selling to, and which deal are you chasing right
-now that you just said you shouldn't be?
-
-**Why they chose you.** Before you answer, the skill tells you to message three
-clients on the spot and ask them. You don't wait for the replies - you answer
-from your own read, and every answer is filed as **belief** (your guess) or
-**evidence** (a client's actual words). When the replies land you re-run and
-update, and everything downstream regenerates.
+one you sell into today, named the way you'd name it. One line.
 
 **Category.** Research lands here, before you choose - because it decides which
 path is honest. It shows what every competitor says (so you can't say it), what
 none of them say (your opening), and which axis the leader owns. It also quotes
 your own homepage back to you and marks the lines that are generic. Then you
 pick: compete with the leader, change what "good" means, or create a new
-category.
+category. This is the one phase where the skill puts options on the table.
 
-**USP - per segment.** Built on what your clients said, not on what you'd like
-to be true. It keeps asking "so what?" until you hit the wall, then asks why
-you and not the alternative - separately for each client segment, because a
+**Clients.** Now, inside that market and against those peers: who are your
+clients? Up to three types, and you choose the types. For each: the role, two
+or three real names, and a line on what makes them buy. Then you mark one
+primary - that's the one the position gets built on. Plus: who are you
+*deliberately* not selling to, and which deal are you chasing right now that
+you just said you shouldn't be?
+
+**The top three reasons they chose you.** Ranked. Before you answer, the skill
+tells you to message three clients on the spot and ask them. You don't wait for
+the replies - you answer from your own read, and each of the three is filed as
+**belief** (your guess) or **evidence** (a client's actual words) and tagged to
+the segment it came from. When the replies land you re-run and update, and
+everything downstream regenerates.
+
+**USP - per segment.** Built on those three reasons, not on what you'd like to
+be true. It keeps asking "so what?" until you hit the wall, then asks why you
+and not the alternative - separately for each client segment, because a
 treasurer doesn't buy what a developer buys. Then, once: what changed in the
 world that makes this urgent now.
 
@@ -61,11 +63,15 @@ published, all four ONLYness slots filled - it's long on purpose), the
 and the **zinger** (the tagline: "Think Different", "Keep Thinking", "Do the
 Impossible").
 
-**Brand.** You pick how the brand should feel from a
-[twelve-archetype wheel](https://thebrandarchetypes.com/archetypes/) - the
-skill proposes one with its reasoning, you overrule it if it's wrong. That one
-choice fills four more rows: personality, voice, emotional triggers, and the
-narrative.
+**Brand.** You pick how the brand should feel from a twelve-archetype wheel -
+the skill proposes one with its reasoning, you overrule it if it's wrong. That
+one choice fills four more rows: personality, voice, emotional triggers, and
+the narrative. It also sends you to
+[thebrandarchetypes.com](https://thebrandarchetypes.com/archetypes/) and tells
+you to spend five minutes there afterwards: all twelve written up with real
+brands on each. You'll recognise your competitors on that wheel, and you'll
+spot the archetype you've been drifting into by accident. Changing the row is a
+one-line edit and everything under it redraws.
 
 **Proof.** The smallest real thing that makes the position credible on day one.
 Then it fact-checks your claims like a suspicious customer would. Anything it
@@ -92,13 +98,14 @@ agency. The markdown is the source of truth; the PDF is regenerated from it.
 - **Three lines, labelled** - the internal positioning statement, the external
   one-liner for your website, and the tagline
 - **Message architecture**, both halves:
-  - *Positioning* - target market, target clients, category, position,
+  - *Positioning* - target market, category, target clients, position,
     positioning one-liner, value proposition, key messages, elevator story
   - *Brand* - mission, archetype, personality, voice, triggers, zingers,
     narrative
-- **Client table** - up to three segments side by side, with why each chose
-  you, whether that's belief or evidence, and the value proposition and
-  differentiator for each
+- **The top three reasons clients chose you**, ranked, each marked belief or
+  evidence and tied to a segment
+- **Client table** - up to three segments side by side, with what each one buys
+  on and the value proposition and differentiator for each
 - **Current copy audit** - your live headlines, marked table stakes, borrowed,
   or actually yours
 - **Category decision** - compete, reframe, or create, with what you give up
@@ -161,7 +168,7 @@ The positioning statement (internal, all four slots filled):
   facts. If they read the same, one is wrong
 - No "all of the above" - the pain of choosing is the exercise
 - Your guess about why clients buy is never presented as something a client
-  said
+  said - each of the three reasons is marked belief or evidence
 
 ## Credits
 

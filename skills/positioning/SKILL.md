@@ -1,6 +1,6 @@
 ---
 name: positioning
-description: Run a 15-minute positioning session for a startup. Work in order - target market, then the client segments, then why those clients chose you, then category, then the USP per segment, then the position that derives from it. Produces the full message architecture (target market, target clients, category, position, positioning one-liner, value proposition, key messages, elevator story, mission, archetype, personality, voice, triggers, zingers, narrative), three distinct lines (internal positioning statement, external one-liner, tagline), and a brand archetype off the twelve-archetype wheel. Outputs both a markdown pack and a styled PDF of the message architecture. Every session ends with the finished pack - solo founder or whole team in one room. Use when a company needs positioning, messaging, category strategy, a value proposition, brand voice, or an answer to "why us".
+description: Run a 15-minute positioning session for a startup. Work in order - the market, then the category, then the client segments, then the top three reasons those clients chose you, then the USP per segment, then the position that derives from it. Produces the full message architecture (target market, category, target clients, position, positioning one-liner, value proposition, key messages, elevator story, mission, archetype, personality, voice, triggers, zingers, narrative), three distinct lines (internal positioning statement, external one-liner, tagline), and a brand archetype off the twelve-archetype wheel. Outputs both a markdown pack and a styled PDF of the message architecture. Every session ends with the finished pack - solo founder or whole team in one room. Use when a company needs positioning, messaging, category strategy, a value proposition, brand voice, or an answer to "why us".
 license: MIT
 metadata:
   author: "Stepan Gershuni, cyber.fund"
@@ -28,20 +28,19 @@ every hire, every partner, every marketer works from it.
 
 ## Operating rules (read first)
 
-**Open input first, options later.** The opening questions - market, clients,
-why those clients chose you, USP - are the founder's own words. Never offer a
-menu of candidate answers there, never draft a suggestion to get them started,
-and never read a tidied version back. Ask, wait, capture, move on. A founder
-shown four plausible markets picks the best-written one instead of the true
-one, and everything downstream inherits the error. Hold all synthesis until the
-pack.
+**Open input, not multiple choice.** Market, clients, why those clients chose
+you, and the USP are the founder's own words. Never offer a menu of candidate
+answers there, never draft a suggestion to get them started, and never read a
+tidied version back. Ask, wait, capture, move on. A founder shown four
+plausible markets picks the best-written one instead of the true one, and
+everything downstream inherits the error. Hold all synthesis until the pack.
 
-**Questions.** From the category phase onward, if an interactive question tool
-is available (for example AskUserQuestion in Claude Code or Cowork), use it for
-every forced choice, and batch up to four *related* choices per round to
-protect the time budget. Otherwise ask in plain text: one question at a time,
-numbered options, wait for the answer. Never stack questions in plain-text
-mode.
+**Questions.** Category and position are the phases where options belong. If an
+interactive question tool is available (for example AskUserQuestion in Claude
+Code or Cowork), use it for every forced choice there, and batch up to four
+*related* choices per round to protect the time budget. Otherwise ask in plain
+text: one question at a time, numbered options, wait for the answer. Never
+stack questions in plain-text mode.
 
 **Forced choice.** In the choice phases: no "all of the above". Gut answers
 over polished answers - tell the user 30 seconds per question is enough. The
@@ -56,8 +55,11 @@ confirmed in one pass, not asked one at a time.
 background during setup. If only web search is available, run a few quick
 searches inline. If there is no web access, skip research and say so in the
 output. Never invent competitors. Research is consumed at the **category**
-phase, not at the positioning statement - it changes which path is honest, so it has to
-land before the path is chosen.
+phase, not at the positioning statement - it changes which path is honest, so
+it has to land before the path is chosen. Category starts at minute 3, so the
+runway is short: launch inside the first thirty seconds, and if the findings
+are late, take the founder's read, mark the path `pending-research`, and
+re-check it against the findings before writing the pack.
 
 **Audit what already exists.** If the company has live copy, quote its
 headline lines verbatim and mark each one against the table-stakes list before
@@ -86,7 +88,7 @@ work out whose files are already there:
 | State | What to do |
 |---|---|
 | No `positioning/` dir, or no `answers-*.md` files | Run the session, write `answers-<name>.md` and `positioning.md` |
-| Files exist from **this** respondent | Re-run the session, or update the answers that changed - client replies to Q5 are the usual reason - and regenerate the pack in place |
+| Files exist from **this** respondent | Re-run the session, or update the answers that changed - client replies to Q8 are the usual reason - and regenerate the pack in place |
 | Files exist from a **different** respondent | Run a fresh session and write it alongside as `answers-<name>.md` / `positioning-<name>.md`. Do not read the other person's answers into this session |
 
 Every row ends the same way: one session, one finished pack. There is no
@@ -94,25 +96,28 @@ second-round mode to route to.
 
 ## The method in one breath
 
-**Target market** first - the name of the market, in their words. Then the
-**clients**: up to three segments the founder names and describes, with real
-examples, one of them marked primary. Then **why those clients chose you**,
-asked after telling the founder to message three clients on the spot, and
-recorded as belief or as a client's actual words. Then **category** - compete,
-reframe, or create, decided against real research, with the compass showing
-which axis the leader owns and which one you introduce. Then the **USP**, per
-segment and built on what the clients said: the So-what drill down to the
-value proposition, the differentiator that is relevant and structural, and the
-irreversible moment behind "why now". Only then the **position**, built on the
-primary segment and compressed into an ONLYness or FIRSTness statement under
-30 words - derived from the USP, never invented ahead of it. That phase
-produces **three separate lines and they are not interchangeable**: the
-positioning statement (internal, all four ONLYness slots filled, never
-published), the positioning one-liner (external, the website headline, the
-statement distilled), and the zinger (the tagline - "Think Different", "Keep
-Thinking", "Do the Impossible"). Then the archetype that gives the position a
-feel and fills four more rows, and a minimum viable proof. Detail lives in the
-reference scripts - load only the one you need.
+**Market** first - the name of the market, in their words, one line. Then
+**category** - compete, reframe, or create, decided against real research, with
+the compass showing which axis the leader owns and which one you introduce.
+Market and category are settled before anyone describes a client, because a
+segment only means something inside a named market and against a named set of
+peers. Then the **clients**: up to three segments the founder names and
+describes, with real examples, one of them marked primary, plus who they
+ignore and the off-profile deal they are chasing anyway. Then **the top three
+reasons those clients chose you**, ranked, asked after telling the founder to
+message three clients on the spot, each one tagged belief or evidence and tied
+to a segment. Then the **USP**, per segment and built on those three reasons:
+the So-what drill down to the value proposition, the differentiator that is
+relevant and structural, and the irreversible moment behind "why now". Only
+then the **position**, built on the primary segment and compressed into an
+ONLYness or FIRSTness statement under 30 words - derived from the USP, never
+invented ahead of it. That phase produces **three separate lines and they are
+not interchangeable**: the positioning statement (internal, all four ONLYness
+slots filled, never published), the positioning one-liner (external, the
+website headline, the statement distilled), and the zinger (the tagline -
+"Think Different", "Keep Thinking", "Do the Impossible"). Then the archetype
+that gives the position a feel and fills four more rows, and a minimum viable
+proof. Detail lives in the reference scripts - load only the one you need.
 
 ## Quality rules (apply to every artifact)
 
@@ -125,8 +130,8 @@ reference scripts - load only the one you need.
   seamless, revolutionary. Plus whatever the research returns as table stakes.
 - Every claim is either true today or explicitly a bet with a proof date.
 - Aspirational is written "By [date] we will..." - never "We are...".
-- A "why they chose us" answer is labelled **belief** or **evidence**. Never
-  present the founder's guess as something a client said.
+- Each of the three reasons clients chose them is labelled **belief** or
+  **evidence**. Never present the founder's guess as something a client said.
 - A claim that is true by construction is not evidence. Flag it as such.
 - The elevator story is dry and factual; the narrative is the emotional
   version of the same facts. If they read the same, one is wrong.

@@ -5,9 +5,14 @@ read: the founder sends it to a new hire, a designer, an agency, a partner. It
 leads with the three lines and the message architecture table, styled the way
 the framework presents it.
 
-Five pages, in this order: the three lines plus the banned words, the message
-architecture, the clients table, where we stand (category, compass, community,
-worldview, proof), and the internal page.
+Five pages, in this order: the three lines, the message architecture, where we
+stand (category, compass, banned words, worldview, proof), clients and why they
+buy, and the internal page.
+
+**Page one carries the three lines and nothing else.** It is the summary
+someone reads in ten seconds and the page they screenshot. Do not park the
+banned words, the client table, or any other block there because another page
+ran out of room - fix the other page instead.
 
 Produce it whenever you produce `positioning/positioning.md`. Two files, same
 run. If the markdown carries a respondent suffix - `positioning-<name>.md`,
@@ -31,13 +36,14 @@ Tokens, and what goes in them:
 | `{{STATEMENT_NOTE}}` `{{ONE_LINER_NOTE}}` `{{ZINGER_NOTE}}` | One line each on what the line does or does not carry. Empty string if nothing to say |
 | Architecture rows | One token per row, `{{TARGET_MARKET}}` through `{{NARRATIVE}}`. `{{ONE_LINER}}` appears twice, in the three lines and in the table |
 | `{{TARGET_MARKET}}` | The market as the founder named it. Not the category |
-| `{{TARGET_CLIENTS}}` | The segments, primary first, one line each. `<ol class="clean">` when there is more than one. Append `<span class="pill blue">primary</span>` to the one the position is built on |
 | `{{CATEGORY}}` | The category, then the path as a pill. The pill text is one of exactly three, verbatim: `Compete in category`, `Redefine category`, `Create new category`. Do not shorten them to compete/reframe/create in output - that shorthand is for the session script, not for the reader |
+| `{{TARGET_CLIENTS}}` | The segments, primary first, one line each. `<ol class="clean">` when there is more than one. Append `<span class="pill blue">primary</span>` to the one the position is built on |
 | `{{KEY_MESSAGES}}` | `<ol><li>…</li></ol>`, three to five. Append `<span class="pill yellow">bet</span>` to any message that did not survive the skeptic pass |
-| `{{BANNED_WORDS}}` | Comma-separated table-stakes list from research. Sits on page one, under the three lines. The standing list is already in the template - do not repeat it |
-| `{{CLIENTS_TABLE}}` | One `<table class="grid">`, one column per segment, primary first. Rows: Who, Named examples, In one line, Why they chose us, Belief or evidence, Value proposition, Differentiator. The belief/evidence row is pills: `<span class="pill green">evidence</span>` for a client's own words, `<span class="pill yellow">belief</span>` for the founder's read |
+| `{{BANNED_WORDS}}` | Comma-separated table-stakes list from research, on the "where we stand" page. The standing list is already in the template - do not repeat it |
+| `{{TOP_REASONS}}` | `<ol class="clean">`, exactly three, ranked, each the sentence a client would say. Tag each with `<span class="pill green">evidence</span>` or `<span class="pill yellow">belief</span>`, and with the segment it came from (or `all`) |
+| `{{CLIENTS_TABLE}}` | One `<table class="grid">`, one column per segment, primary first. Rows: Who, Named examples, In one line, Buys on, Value proposition, Differentiator. "Buys on" points at which of the three reasons that segment actually buys on |
 | `{{CLIENTS_NOTE}}` | A `<div class="banned">` note: whether the client outreach went out and when, that anything still marked belief is the founder's read, and the cross-segment verdict if all three differentiators matched or none did |
-| `{{CATEGORY_BLOCK}}` `{{COMPASS_BLOCK}}` `{{COMMUNITY_BLOCK}}` `{{WORLDVIEW_BLOCK}}` | HTML fragments. Use `<ul class="clean">` with `<span class="k-inline">Label:</span>` leading each item |
+| `{{CATEGORY_BLOCK}}` `{{COMPASS_BLOCK}}` `{{WORLDVIEW_BLOCK}}` `{{COMMUNITY_BLOCK}}` | HTML fragments. Use `<ul class="clean">` with `<span class="k-inline">Label:</span>` leading each item. `{{COMMUNITY_BLOCK}}` is the ignore list and the deal being walked past, and it sits on the clients page |
 | `{{MVP}}` | Minimum viable proof plus its date |
 | `{{VERIFICATION_TABLE}}` | `<table class="grid">`. Verdicts are pills, not plain cells: `<span class="pill green">Survives</span>`, `<span class="pill yellow">Bet</span>`, `<span class="pill red">Fails</span>`, `<span class="pill gray">Not falsifiable</span>`. A `Bet` carries the promised date and the mechanism that has to exist by then |
 | `{{OPEN_DECISIONS}}` | `<ol class="clean">` with an owner and a date per item |
@@ -86,9 +92,11 @@ it and print to PDF from the browser, and say so in the summary.
 
 - The file exists and is over ~20KB. A tiny PDF means a blank render.
 - No `{{` survives in the HTML.
+- Page one shows the three lines and nothing else.
 - Five pages, not six. A sixth page means something overflowed - almost always
   the architecture, and almost always because the elevator story or the
-  narrative ran long. Shorten the prose rather than editing the CSS.
+  narrative ran long. Shorten the prose rather than editing the CSS, and never
+  by relocating a block onto page one.
 - The architecture table did not split across a page break mid-block.
 - The clients table fits its page. Three verbose segments will push it over;
   tighten the "in one line" cells first.

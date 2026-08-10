@@ -36,12 +36,6 @@ If it needs a second clause, it is not distilled yet.*
 Different", "Keep Thinking", "Do the Impossible". It should rhyme with the
 archetype, survive being said out loud, and still make sense in five years.*
 
-## Words we do not use
-
-**Banned from every artifact** - table stakes shared with the competitive set:
-{list from research}. Plus the standing list: innovative, cutting-edge,
-world-class, unique, seamless, revolutionary.
-
 ## Message architecture
 
 The full architecture. The top block is the position; the bottom block is how
@@ -52,9 +46,9 @@ another.
 
 | | |
 |---|---|
-| **Target market** | {The market you are in, named plainly. Not the category you want to own - that is the next row.} |
+| **Target market** | {The market you are in, named plainly. Not the category - that is the next row.} |
+| **Category** | {The group of peers you belong to, inside that market} - {Compete in category / Redefine category / Create new category} |
 | **Target clients** | {Up to three segments, primary first. Each a role plus a qualifier, not an industry. Full detail in the Clients section below.} |
-| **Category** | {The group of peers you belong to} - {Compete in category / Redefine category / Create new category} |
 | **Position** | {Your differentiated role in the industry and your ultimate customer relevance, in one sentence. Rooted in the primary segment's competitive advantage below. This is the positioning statement.} |
 | **Positioning one-liner** | {The distilled, external version. Website headline. Category plus benefit, no competitor.} |
 | **Value proposition** | {The key benefit you promise the primary segment - the wall the So-what drill hit. Per-segment variants in the Clients section.} |
@@ -66,45 +60,12 @@ another.
 | | |
 |---|---|
 | **Mission** | {What the company does every day to achieve its vision} |
-| **Archetype** | {One of twelve} - {the promise, one line}. [Read up on the twelve](https://thebrandarchetypes.com/archetypes/) |
+| **Archetype** | {One of twelve} - {the promise, one line}. Worth five minutes: [all twelve, with examples](https://thebrandarchetypes.com/archetypes/) |
 | **Personality** | {Three adjectives. Traits, not aspirations.} |
 | **Voice** | {Launch copy should sound {traits}, never {shadow}.} |
 | **Triggers** | {The archetype's driver from the wheel, plus the one or two secondary emotional levers this buyer actually responds to} |
 | **Zingers** | {The tagline. A repeatable, memorable sound bite that ignites the narrative in people's minds - "Think Different", "Keep Thinking", "Do the Impossible". Carries the feeling, not the feature set.} |
 | **Narrative** | {The emotionally charged story that convinces and converts prospects. The counterpart to the elevator story: same facts, told to move someone.} |
-
-## Clients and why they buy
-
-Up to three segments. The value proposition and the differentiator are allowed
-to be different for each, and usually are. The position is built on the
-primary segment only.
-
-| | Segment 1 {primary} | Segment 2 | Segment 3 |
-|---|---|---|---|
-| **Who** | {role plus qualifier} | {} | {} |
-| **Named examples** | {real clients or pipeline} | {} | {} |
-| **In one line** | {what they do, what they did before, what makes them buy} | {} | {} |
-| **Why they chose us** | "{the sentence a client would say}" | "{}" | "{}" |
-| **Belief or evidence** | {belief / evidence} | {} | {} |
-| **Value proposition** | {the wall the So-what drill hit} | {} | {} |
-| **Differentiator** | {relevant and structural} | {} | {} |
-
-{Client outreach: sent {date} / not yet sent. Anything still marked **belief**
-is the founder's read, not the client's words. Update those rows first when
-the replies land, then regenerate this pack - the USP, the position and the
-key messages all sit downstream of them.}
-
-{If all three segments produced the same differentiator: say whether that means
-they are really one segment or the answer is generic. If they produced three
-unrelated ones: say that the company has three products and this position
-covers one, and put it in Open decisions.}
-
-## Current copy audit
-
-{Verbatim lines from the company's live site or deck, each marked: **table
-stakes** (everyone says it), **borrowed** (restates a competitor's owned axis
-in weaker words), or **ours** (actually differentiated). Delete this section
-only if there was no existing copy to audit.}
 
 ## Category
 
@@ -118,18 +79,62 @@ only if there was no existing copy to audit.}
 - {If an obvious enemy was deliberately *not* named, say who and why. That
   decision is as load-bearing as the one that was made.}
 
-## Compass
+### Compass
 
 - Axis the leader owns: {}
 - Axis we introduce: {}
 - Placement: {us vs. the named players on the two axes - text or diagram}
 - The empty quadrant: {which combination nobody occupies, and whether we can}
 
-## Community
+### Words we do not use
 
-- **Market:** {}
-- **Serving:** {the segments, primary first}
-- **Ignoring:** {}
+**Banned from every artifact** - table stakes shared with the competitive set:
+{list from research}. Plus the standing list: innovative, cutting-edge,
+world-class, unique, seamless, revolutionary.
+
+### Current copy audit
+
+{Verbatim lines from the company's live site or deck, each marked: **table
+stakes** (everyone says it), **borrowed** (restates a competitor's owned axis
+in weaker words), or **ours** (actually differentiated). Delete this section
+only if there was no existing copy to audit.}
+
+## Clients and why they buy
+
+Up to three segments. The value proposition and the differentiator are allowed
+to be different for each, and usually are. The position is built on the
+primary segment only.
+
+### The top three reasons clients chose us
+
+1. "{the sentence a client would say}" - {belief / evidence} - {segment or all}
+2. "{}" - {belief / evidence} - {segment or all}
+3. "{}" - {belief / evidence} - {segment or all}
+
+{Client outreach: sent {date} / not yet sent. Anything marked **belief** is the
+founder's read, not the client's words. Update these three first when the
+replies land, then regenerate this pack - the USP, the position and the key
+messages all sit downstream of them.}
+
+### The segments
+
+| | Segment 1 {primary} | Segment 2 | Segment 3 |
+|---|---|---|---|
+| **Who** | {role plus qualifier} | {} | {} |
+| **Named examples** | {real clients or pipeline} | {} | {} |
+| **In one line** | {what they do, what they did before, what makes them buy} | {} | {} |
+| **Buys on** | {which of the three reasons this segment actually buys on} | {} | {} |
+| **Value proposition** | {the wall the So-what drill hit} | {} | {} |
+| **Differentiator** | {relevant and structural} | {} | {} |
+
+{If all three segments produced the same differentiator: say whether that means
+they are really one segment or the answer is generic. If they produced three
+unrelated ones: say that the company has three products and this position
+covers one, and put it in Open decisions.}
+
+### Who we do not serve
+
+- **Ignoring:** {a named segment we could plausibly serve but won't}
 - **The deal we're walking past:** {the pressure-probe answer}
 
 ## Worldview
